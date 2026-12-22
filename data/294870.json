@@ -1,0 +1,3177 @@
+{
+"contracts": [
+{
+"rcept_dt": "20190131",
+"rcept_no": "20190131800271",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20190228",
+"rcept_no": "20190228800753",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20190312",
+"rcept_no": "20190312800545",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20190318",
+"rcept_no": "20190318800343",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20190325",
+"rcept_no": "20190325800151",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20190327",
+"rcept_no": "20190327800493",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20190429",
+"rcept_no": "20190429800536",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20190516",
+"rcept_no": "20190516800313",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20190617",
+"rcept_no": "20190617800313",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20190619",
+"rcept_no": "20190619800114",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20190627",
+"rcept_no": "20190627800128",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20190627",
+"rcept_no": "20190627800523",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20190925",
+"rcept_no": "20190925800253",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191011",
+"rcept_no": "20191011800252",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191016",
+"rcept_no": "20191016800135",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191022",
+"rcept_no": "20191022800240",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191025",
+"rcept_no": "20191025800178",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191031",
+"rcept_no": "20191031800556",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191105",
+"rcept_no": "20191105800121",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191107",
+"rcept_no": "20191107800159",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191118",
+"rcept_no": "20191118800172",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191126",
+"rcept_no": "20191126800375",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191213",
+"rcept_no": "20191213800664",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191218",
+"rcept_no": "20191218800110",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191218",
+"rcept_no": "20191218800113",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191218",
+"rcept_no": "20191218800472",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191218",
+"rcept_no": "20191218800526",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191219",
+"rcept_no": "20191219800570",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191226",
+"rcept_no": "20191226800172",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20191226",
+"rcept_no": "20191226800551",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200203",
+"rcept_no": "20200203800709",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200203",
+"rcept_no": "20200203800713",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2017-11-01",
+"end": "2020-10-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20200212",
+"rcept_no": "20200212800802",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200408",
+"rcept_no": "20200408800408",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2018-10-31",
+"end": "2018-08-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20200413",
+"rcept_no": "20200413800335",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200423",
+"rcept_no": "20200423800486",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200427",
+"rcept_no": "20200427800379",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200511",
+"rcept_no": "20200511800412",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200529",
+"rcept_no": "20200529800214",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200603",
+"rcept_no": "20200603800215",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200616",
+"rcept_no": "20200616800421",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2018-07-30",
+"end": "2021-07-29",
+"report": "체결"
+},
+{
+"rcept_dt": "20200618",
+"rcept_no": "20200618800472",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200619",
+"rcept_no": "20200619800606",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200625",
+"rcept_no": "20200625800187",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200626",
+"rcept_no": "20200626800594",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200629",
+"rcept_no": "20200629800208",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200723",
+"rcept_no": "20200723800230",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200828",
+"rcept_no": "20200828800457",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200914",
+"rcept_no": "20200914800238",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20200922",
+"rcept_no": "20200922800440",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2020-07-06",
+"end": "2023-07-06",
+"report": "체결"
+},
+{
+"rcept_dt": "20201023",
+"rcept_no": "20201023800334",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20201028",
+"rcept_no": "20201028800300",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20201124",
+"rcept_no": "20201124800470",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20201209",
+"rcept_no": "20201209800215",
+"correction": false,
+"ratio_pct": 2.6,
+"amount_won": 108098307508.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20201210",
+"rcept_no": "20201210800602",
+"correction": false,
+"ratio_pct": 5.0,
+"amount_won": 209208000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20201215",
+"rcept_no": "20201215801257",
+"correction": true,
+"ratio_pct": 4.4,
+"amount_won": 237544033000.0,
+"start": "2016-08-18",
+"end": "2023-08-17",
+"report": "체결"
+},
+{
+"rcept_dt": "20201216",
+"rcept_no": "20201216801387",
+"correction": true,
+"ratio_pct": 137615480000.0,
+"amount_won": 137615480000.0,
+"start": "2015-12-30",
+"end": "2022-12-29",
+"report": "체결"
+},
+{
+"rcept_dt": "20201217",
+"rcept_no": "20201217800617",
+"correction": true,
+"ratio_pct": 116572373600.0,
+"amount_won": 116572373600.0,
+"start": "2015-12-30",
+"end": "2022-12-29",
+"report": "체결"
+},
+{
+"rcept_dt": "20210122",
+"rcept_no": "20210122800239",
+"correction": false,
+"ratio_pct": 8.0,
+"amount_won": 338150000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210209",
+"rcept_no": "20210209801343",
+"correction": true,
+"ratio_pct": 393800000000.0,
+"amount_won": 393800000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210222",
+"rcept_no": "20210222800665",
+"correction": false,
+"ratio_pct": 5.5,
+"amount_won": 230138300000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210316",
+"rcept_no": "20210316800473",
+"correction": false,
+"ratio_pct": 5.6,
+"amount_won": 237845600000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210316",
+"rcept_no": "20210316800481",
+"correction": false,
+"ratio_pct": 6.3,
+"amount_won": 266644800000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210316",
+"rcept_no": "20210316801923",
+"correction": false,
+"ratio_pct": 2.9,
+"amount_won": 123904000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210406",
+"rcept_no": "20210406800587",
+"correction": true,
+"ratio_pct": 199642926412.0,
+"amount_won": 199642926412.0,
+"start": "2019-12-31",
+"end": "2022-07-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20210422",
+"rcept_no": "20210422800286",
+"correction": false,
+"ratio_pct": 3.0,
+"amount_won": 111577400000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210429",
+"rcept_no": "20210429800321",
+"correction": false,
+"ratio_pct": 5.1,
+"amount_won": 188028900000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210513",
+"rcept_no": "20210513800549",
+"correction": false,
+"ratio_pct": 2.6,
+"amount_won": 93962000000.0,
+"start": "2021-10-01",
+"end": "2023-11-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20210531",
+"rcept_no": "20210531800418",
+"correction": false,
+"ratio_pct": 10.2,
+"amount_won": 374969618541.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210615",
+"rcept_no": "20210615800496",
+"correction": true,
+"ratio_pct": 188410800000.0,
+"amount_won": 191893400000.0,
+"start": "2021-04-26",
+"end": "2023-12-26",
+"report": "체결"
+},
+{
+"rcept_dt": "20210615",
+"rcept_no": "20210615800501",
+"correction": false,
+"ratio_pct": 6.0,
+"amount_won": 221177000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210616",
+"rcept_no": "20210616800279",
+"correction": false,
+"ratio_pct": 4.5,
+"amount_won": 164701900000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210621",
+"rcept_no": "20210621800261",
+"correction": true,
+"ratio_pct": 939909250000.0,
+"amount_won": 1074100000000.0,
+"start": "2020-06-03",
+"end": "2023-11-03",
+"report": "체결"
+},
+{
+"rcept_dt": "20210622",
+"rcept_no": "20210622800394",
+"correction": false,
+"ratio_pct": 2.4,
+"amount_won": 87624000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210624",
+"rcept_no": "20210624800484",
+"correction": false,
+"ratio_pct": 9.4,
+"amount_won": 344245000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210702",
+"rcept_no": "20210702800567",
+"correction": false,
+"ratio_pct": 4.7,
+"amount_won": 170932000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210705",
+"rcept_no": "20210705800297",
+"correction": false,
+"ratio_pct": 4.1,
+"amount_won": 149586000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210726",
+"rcept_no": "20210726800252",
+"correction": false,
+"ratio_pct": 8.5,
+"amount_won": 312965000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210730",
+"rcept_no": "20210730800003",
+"correction": true,
+"ratio_pct": 2.6,
+"amount_won": 107680672000.0,
+"start": "2018-07-30",
+"end": "2018-07-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20210812",
+"rcept_no": "20210812800253",
+"correction": true,
+"ratio_pct": 119692346400.0,
+"amount_won": 119692346400.0,
+"start": "2015-12-30",
+"end": "2022-12-29",
+"report": "체결"
+},
+{
+"rcept_dt": "20210812",
+"rcept_no": "20210812800350",
+"correction": true,
+"ratio_pct": 160880024820.0,
+"amount_won": 160880024820.0,
+"start": "2015-12-30",
+"end": "2022-12-29",
+"report": "체결"
+},
+{
+"rcept_dt": "20210830",
+"rcept_no": "20210830800327",
+"correction": false,
+"ratio_pct": 13.9,
+"amount_won": 509486640000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210906",
+"rcept_no": "20210906800330",
+"correction": true,
+"ratio_pct": 209208000000.0,
+"amount_won": 209208000000.0,
+"start": "2021-05-27",
+"end": "2024-03-27",
+"report": "체결"
+},
+{
+"rcept_dt": "20210914",
+"rcept_no": "20210914800098",
+"correction": false,
+"ratio_pct": 2.8,
+"amount_won": 101945399000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210915",
+"rcept_no": "20210915800084",
+"correction": false,
+"ratio_pct": 10.2,
+"amount_won": 375268600000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20210927",
+"rcept_no": "20210927800258",
+"correction": true,
+"ratio_pct": 207910593838.0,
+"amount_won": 207910593838.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20211020",
+"rcept_no": "20211020800446",
+"correction": false,
+"ratio_pct": 4.3,
+"amount_won": 163483284000.0,
+"start": "2019-03-30",
+"end": "2022-04-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20211103",
+"rcept_no": "20211103800221",
+"correction": true,
+"ratio_pct": 4.5,
+"amount_won": 241168620500.0,
+"start": "2016-08-18",
+"end": "2023-08-17",
+"report": "체결"
+},
+{
+"rcept_dt": "20211123",
+"rcept_no": "20211123800182",
+"correction": false,
+"ratio_pct": 4.7,
+"amount_won": 172901325216.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20211208",
+"rcept_no": "20211208800526",
+"correction": false,
+"ratio_pct": 7.9,
+"amount_won": 289349955500.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20211213",
+"rcept_no": "20211213800743",
+"correction": true,
+"ratio_pct": 4.5,
+"amount_won": 241077267250.0,
+"start": "2016-08-18",
+"end": "2023-08-17",
+"report": "체결"
+},
+{
+"rcept_dt": "20211221",
+"rcept_no": "20211221800279",
+"correction": true,
+"ratio_pct": 4.4,
+"amount_won": 123353559200.0,
+"start": "2015-12-30",
+"end": "2022-12-29",
+"report": "체결"
+},
+{
+"rcept_dt": "20211221",
+"rcept_no": "20211221800281",
+"correction": true,
+"ratio_pct": 3.1,
+"amount_won": 163642853244.0,
+"start": "2015-12-30",
+"end": "2022-12-29",
+"report": "체결"
+},
+{
+"rcept_dt": "20211222",
+"rcept_no": "20211222800139",
+"correction": true,
+"ratio_pct": 344245000000.0,
+"amount_won": 344245000000.0,
+"start": "2021-09-01",
+"end": "2024-02-01",
+"report": "체결"
+},
+{
+"rcept_dt": "20211222",
+"rcept_no": "20211222800145",
+"correction": false,
+"ratio_pct": 4.3,
+"amount_won": 156368562000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20211222",
+"rcept_no": "20211222800146",
+"correction": false,
+"ratio_pct": 5.4,
+"amount_won": 197213342700.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20211222",
+"rcept_no": "20211222800149",
+"correction": false,
+"ratio_pct": 5.8,
+"amount_won": 214705776700.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20211223",
+"rcept_no": "20211223800733",
+"correction": true,
+"ratio_pct": 7.8,
+"amount_won": 217584560000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20211223",
+"rcept_no": "20211223800744",
+"correction": true,
+"ratio_pct": 300316334935.0,
+"amount_won": 300316334935.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20211227",
+"rcept_no": "20211227800294",
+"correction": false,
+"ratio_pct": 3.2,
+"amount_won": 119202600000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20211228",
+"rcept_no": "20211228800895",
+"correction": true,
+"ratio_pct": 218191760000.0,
+"amount_won": 218191760000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20211229",
+"rcept_no": "20211229800183",
+"correction": true,
+"ratio_pct": 2.7,
+"amount_won": 114147528000.0,
+"start": "2018-07-30",
+"end": "2022-06-29",
+"report": "체결"
+},
+{
+"rcept_dt": "20220103",
+"rcept_no": "20220103800119",
+"correction": false,
+"ratio_pct": 3.8,
+"amount_won": 140774500000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20220225",
+"rcept_no": "20220225801505",
+"correction": true,
+"ratio_pct": 3.0,
+"amount_won": 126788200000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20220318",
+"rcept_no": "20220318801175",
+"correction": false,
+"ratio_pct": 7.7,
+"amount_won": 282812352870.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20220401",
+"rcept_no": "20220401800420",
+"correction": false,
+"ratio_pct": 8.8,
+"amount_won": 294400221000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20220408",
+"rcept_no": "20220408800561",
+"correction": false,
+"ratio_pct": 20.4,
+"amount_won": 1097190000000.0,
+"start": null,
+"end": null,
+"report": "해지"
+},
+{
+"rcept_dt": "20220413",
+"rcept_no": "20220413800665",
+"correction": false,
+"ratio_pct": 6.6,
+"amount_won": 182969600000.0,
+"start": null,
+"end": null,
+"report": "해지"
+},
+{
+"rcept_dt": "20220413",
+"rcept_no": "20220413800666",
+"correction": false,
+"ratio_pct": 4.0,
+"amount_won": 134103412000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20220420",
+"rcept_no": "20220420800564",
+"correction": true,
+"ratio_pct": 1.7,
+"amount_won": 71720500000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20220420",
+"rcept_no": "20220420800566",
+"correction": false,
+"ratio_pct": 8.7,
+"amount_won": 292964982336.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20220504",
+"rcept_no": "20220504800137",
+"correction": false,
+"ratio_pct": 11.5,
+"amount_won": 385754469054.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20220523",
+"rcept_no": "20220523800406",
+"correction": true,
+"ratio_pct": 13.9,
+"amount_won": 509486640000.0,
+"start": "2021-10-25",
+"end": "2024-07-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20220526",
+"rcept_no": "20220526800347",
+"correction": true,
+"ratio_pct": 4.4,
+"amount_won": 123659790400.0,
+"start": "2015-12-30",
+"end": "2022-12-29",
+"report": "체결"
+},
+{
+"rcept_dt": "20220526",
+"rcept_no": "20220526800360",
+"correction": true,
+"ratio_pct": 3.1,
+"amount_won": 167245686808.0,
+"start": "2015-12-30",
+"end": "2022-12-29",
+"report": "체결"
+},
+{
+"rcept_dt": "20220622",
+"rcept_no": "20220622800205",
+"correction": true,
+"ratio_pct": 5.0,
+"amount_won": 268131808390.0,
+"start": "2016-08-18",
+"end": "2023-08-17",
+"report": "체결"
+},
+{
+"rcept_dt": "20220629",
+"rcept_no": "20220629800485",
+"correction": true,
+"ratio_pct": 2.7,
+"amount_won": 114147528000.0,
+"start": "2018-07-30",
+"end": "2022-09-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20220707",
+"rcept_no": "20220707800196",
+"correction": true,
+"ratio_pct": 7.9,
+"amount_won": 221853000000.0,
+"start": "2021-03-01",
+"end": "2024-05-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20220715",
+"rcept_no": "20220715800553",
+"correction": true,
+"ratio_pct": 5.8,
+"amount_won": 245241400000.0,
+"start": "2021-10-07",
+"end": "2024-06-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20220721",
+"rcept_no": "20220721800530",
+"correction": false,
+"ratio_pct": 5.7,
+"amount_won": 191835000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20220729",
+"rcept_no": "20220729800734",
+"correction": false,
+"ratio_pct": 9.3,
+"amount_won": 390620310437.0,
+"start": null,
+"end": null,
+"report": "해지"
+},
+{
+"rcept_dt": "20220801",
+"rcept_no": "20220801800447",
+"correction": false,
+"ratio_pct": 5.8,
+"amount_won": 196306262584.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20220803",
+"rcept_no": "20220803800413",
+"correction": true,
+"ratio_pct": 1.8,
+"amount_won": 98627730000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20220804",
+"rcept_no": "20220804800257",
+"correction": true,
+"ratio_pct": 4.1,
+"amount_won": 149586000000.0,
+"start": "2021-11-10",
+"end": "2024-05-09",
+"report": "체결"
+},
+{
+"rcept_dt": "20220823",
+"rcept_no": "20220823800144",
+"correction": false,
+"ratio_pct": 4.1,
+"amount_won": 137992909164.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20220830",
+"rcept_no": "20220830800463",
+"correction": false,
+"ratio_pct": 7.9,
+"amount_won": 289349955500.0,
+"start": null,
+"end": null,
+"report": "해지"
+},
+{
+"rcept_dt": "20220914",
+"rcept_no": "20220914800396",
+"correction": false,
+"ratio_pct": 3.1,
+"amount_won": 103992991000.0,
+"start": "2020-07-01",
+"end": "2023-11-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20220929",
+"rcept_no": "20220929800312",
+"correction": false,
+"ratio_pct": 9.8,
+"amount_won": 330704500000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20221026",
+"rcept_no": "20221026800391",
+"correction": true,
+"ratio_pct": 170932000000.0,
+"amount_won": 184722679000.0,
+"start": "2022-10-01",
+"end": "2025-12-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20221104",
+"rcept_no": "20221104800106",
+"correction": true,
+"ratio_pct": 807314623250.0,
+"amount_won": 1091939202000.0,
+"start": "2020-02-15",
+"end": "2024-12-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20221109",
+"rcept_no": "20221109800086",
+"correction": false,
+"ratio_pct": 8.1,
+"amount_won": 273418744336.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20221205",
+"rcept_no": "20221205800535",
+"correction": false,
+"ratio_pct": 9.1,
+"amount_won": 304990783240.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20221206",
+"rcept_no": "20221206800450",
+"correction": false,
+"ratio_pct": 9.5,
+"amount_won": 319336219003.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20221207",
+"rcept_no": "20221207800237",
+"correction": true,
+"ratio_pct": 17.3,
+"amount_won": 484249970162.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20221208",
+"rcept_no": "20221208800293",
+"correction": true,
+"ratio_pct": 2.0,
+"amount_won": 82330000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20221212",
+"rcept_no": "20221212800591",
+"correction": true,
+"ratio_pct": 5.5,
+"amount_won": 295025687275.0,
+"start": "2016-08-18",
+"end": "2023-08-17",
+"report": "체결"
+},
+{
+"rcept_dt": "20221223",
+"rcept_no": "20221223800727",
+"correction": true,
+"ratio_pct": 3.4,
+"amount_won": 181107466000.0,
+"start": "2015-12-30",
+"end": "2023-12-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20221223",
+"rcept_no": "20221223800730",
+"correction": true,
+"ratio_pct": 4.5,
+"amount_won": 124305004000.0,
+"start": "2015-12-30",
+"end": "2023-12-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20221226",
+"rcept_no": "20221226800913",
+"correction": true,
+"ratio_pct": 8.4,
+"amount_won": 235757760000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20230105",
+"rcept_no": "20230105800138",
+"correction": false,
+"ratio_pct": 3.9,
+"amount_won": 129886362000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20230118",
+"rcept_no": "20230118800295",
+"correction": false,
+"ratio_pct": 9.1,
+"amount_won": 255321000000.0,
+"start": null,
+"end": null,
+"report": "해지"
+},
+{
+"rcept_dt": "20230227",
+"rcept_no": "20230227800863",
+"correction": true,
+"ratio_pct": 3.3,
+"amount_won": 138459037966.0,
+"start": "2021-10-19",
+"end": "2024-08-18",
+"report": "체결"
+},
+{
+"rcept_dt": "20230314",
+"rcept_no": "20230314801358",
+"correction": true,
+"ratio_pct": 4.8,
+"amount_won": 257388000000.0,
+"start": "2022-01-10",
+"end": "2025-06-20",
+"report": "체결"
+},
+{
+"rcept_dt": "20230426",
+"rcept_no": "20230426800167",
+"correction": true,
+"ratio_pct": 3.2,
+"amount_won": 117253745000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20230510",
+"rcept_no": "20230510800242",
+"correction": true,
+"ratio_pct": 3.5,
+"amount_won": 148553000000.0,
+"start": "2021-09-30",
+"end": "2025-03-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20230602",
+"rcept_no": "20230602800604",
+"correction": true,
+"ratio_pct": 152497980000.0,
+"amount_won": 152497980000.0,
+"start": "2018-10-16",
+"end": "2024-05-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20230616",
+"rcept_no": "20230616800102",
+"correction": false,
+"ratio_pct": 7.8,
+"amount_won": 258841300000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20230629",
+"rcept_no": "20230629800737",
+"correction": true,
+"ratio_pct": 13.0,
+"amount_won": 697301595683.0,
+"start": "2023-01-27",
+"end": "2027-02-26",
+"report": "체결"
+},
+{
+"rcept_dt": "20230630",
+"rcept_no": "20230630800341",
+"correction": true,
+"ratio_pct": 3.0,
+"amount_won": 15825290037.0,
+"start": "2019-01-01",
+"end": "2024-03-26",
+"report": "체결"
+},
+{
+"rcept_dt": "20230630",
+"rcept_no": "20230630800354",
+"correction": true,
+"ratio_pct": 366630000000.0,
+"amount_won": 366630000000.0,
+"start": "2021-09-07",
+"end": "2021-09-01",
+"report": "체결"
+},
+{
+"rcept_dt": "20230630",
+"rcept_no": "20230630800382",
+"correction": true,
+"ratio_pct": 5.0,
+"amount_won": 268331000000.0,
+"start": "2022-01-10",
+"end": "2025-06-20",
+"report": "체결"
+},
+{
+"rcept_dt": "20230706",
+"rcept_no": "20230706800270",
+"correction": true,
+"ratio_pct": 3.0,
+"amount_won": 158252900370.0,
+"start": "2019-01-01",
+"end": "2024-03-26",
+"report": "체결"
+},
+{
+"rcept_dt": "20230719",
+"rcept_no": "20230719800314",
+"correction": true,
+"ratio_pct": 8.4,
+"amount_won": 353497223531.0,
+"start": "2020-07-15",
+"end": "2023-07-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20230726",
+"rcept_no": "20230726800385",
+"correction": false,
+"ratio_pct": 3.0,
+"amount_won": 97476000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20230802",
+"rcept_no": "20230802800321",
+"correction": true,
+"ratio_pct": 119202600000.0,
+"amount_won": 119202600000.0,
+"start": "2022-02-28",
+"end": "2024-07-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20230802",
+"rcept_no": "20230802800490",
+"correction": true,
+"ratio_pct": 229781459438.0,
+"amount_won": 229781459438.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20230810",
+"rcept_no": "20230810800433",
+"correction": true,
+"ratio_pct": 103992991000.0,
+"amount_won": 103992991000.0,
+"start": "2020-07-01",
+"end": "2023-11-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20230816",
+"rcept_no": "20230816800259",
+"correction": true,
+"ratio_pct": 156368562000.0,
+"amount_won": 156368562000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20230816",
+"rcept_no": "20230816800266",
+"correction": true,
+"ratio_pct": 197213342700.0,
+"amount_won": 197213342700.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20230816",
+"rcept_no": "20230816800274",
+"correction": true,
+"ratio_pct": 214705776700.0,
+"amount_won": 214705776700.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20230817",
+"rcept_no": "20230817800467",
+"correction": true,
+"ratio_pct": 5.5,
+"amount_won": 295025687275.0,
+"start": "2016-08-18",
+"end": "2023-08-17",
+"report": "체결"
+},
+{
+"rcept_dt": "20230901",
+"rcept_no": "20230901800255",
+"correction": true,
+"ratio_pct": 6.6,
+"amount_won": 242584000000.0,
+"start": "2023-07-01",
+"end": "2026-08-01",
+"report": "체결"
+},
+{
+"rcept_dt": "20230914",
+"rcept_no": "20230914800468",
+"correction": false,
+"ratio_pct": 13.6,
+"amount_won": 647850182581.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20231017",
+"rcept_no": "20231017800431",
+"correction": false,
+"ratio_pct": 4.5,
+"amount_won": 149687500000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20231019",
+"rcept_no": "20231019800045",
+"correction": false,
+"ratio_pct": 3.0,
+"amount_won": 100080420000.0,
+"start": "2021-09-30",
+"end": "2023-11-24",
+"report": "체결"
+},
+{
+"rcept_dt": "20231027",
+"rcept_no": "20231027800746",
+"correction": true,
+"ratio_pct": 5.2,
+"amount_won": 219795000000.0,
+"start": "2023-11-30",
+"end": "2026-05-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20231027",
+"rcept_no": "20231027800864",
+"correction": false,
+"ratio_pct": 2.5,
+"amount_won": 83554630000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20231122",
+"rcept_no": "20231122800114",
+"correction": true,
+"ratio_pct": 304990783240.0,
+"amount_won": 304990783240.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20231128",
+"rcept_no": "20231128800558",
+"correction": true,
+"ratio_pct": 221.853,
+"amount_won": 221.853,
+"start": "2021-03-01",
+"end": "2021-03-01",
+"report": "체결"
+},
+{
+"rcept_dt": "20231129",
+"rcept_no": "20231129800078",
+"correction": true,
+"ratio_pct": 14.1,
+"amount_won": 475325357160.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20231208",
+"rcept_no": "20231208800564",
+"correction": false,
+"ratio_pct": 2.9,
+"amount_won": 95124500000.0,
+"start": "2010-10-05",
+"end": "2026-12-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20231214",
+"rcept_no": "20231214801558",
+"correction": true,
+"ratio_pct": 2.6,
+"amount_won": 93962000000.0,
+"start": "2021-10-01",
+"end": "2023-11-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20231222",
+"rcept_no": "20231222800261",
+"correction": false,
+"ratio_pct": 10.99,
+"amount_won": 362592607481.0,
+"start": "2023-12-22",
+"end": "2028-11-24",
+"report": "체결"
+},
+{
+"rcept_dt": "20231227",
+"rcept_no": "20231227800674",
+"correction": true,
+"ratio_pct": 235757760000.0,
+"amount_won": 235757760000.0,
+"start": "2015-05-28",
+"end": "2024-12-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20231228",
+"rcept_no": "20231228800859",
+"correction": false,
+"ratio_pct": 3.0,
+"amount_won": 97472619047.0,
+"start": "2024-01-24",
+"end": "2028-10-22",
+"report": "체결"
+},
+{
+"rcept_dt": "20240108",
+"rcept_no": "20240108800336",
+"correction": true,
+"ratio_pct": 6.4,
+"amount_won": 180016480759.0,
+"start": "2018-10-16",
+"end": "2018-10-16",
+"report": "체결"
+},
+{
+"rcept_dt": "20240111",
+"rcept_no": "20240111800159",
+"correction": false,
+"ratio_pct": 2.9,
+"amount_won": 96271490148.0,
+"start": "2024-04-15",
+"end": "2027-06-28",
+"report": "체결"
+},
+{
+"rcept_dt": "20240115",
+"rcept_no": "20240115800641",
+"correction": true,
+"ratio_pct": 1091939202000.0,
+"amount_won": 1091939202000.0,
+"start": "2020-02-15",
+"end": "2020-02-15",
+"report": "체결"
+},
+{
+"rcept_dt": "20240115",
+"rcept_no": "20240115800708",
+"correction": true,
+"ratio_pct": 82330000000.0,
+"amount_won": 82330000000.0,
+"start": "2022-11-07",
+"end": "2026-04-06",
+"report": "체결"
+},
+{
+"rcept_dt": "20240229",
+"rcept_no": "20240229800574",
+"correction": false,
+"ratio_pct": 2.5,
+"amount_won": 83450228400.0,
+"start": "2023-06-08",
+"end": "2026-09-07",
+"report": "체결"
+},
+{
+"rcept_dt": "20240326",
+"rcept_no": "20240326801306",
+"correction": true,
+"ratio_pct": 3.0,
+"amount_won": 158252900370.0,
+"start": "2019-01-01",
+"end": "2019-01-01",
+"report": "체결"
+},
+{
+"rcept_dt": "20240329",
+"rcept_no": "20240329801443",
+"correction": true,
+"ratio_pct": 189432965000.0,
+"amount_won": 189432965000.0,
+"start": "2021-07-07",
+"end": "2025-06-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20240415",
+"rcept_no": "20240415800653",
+"correction": true,
+"ratio_pct": 138459037966.0,
+"amount_won": 138459037966.0,
+"start": "2021-10-19",
+"end": "2021-10-19",
+"report": "체결"
+},
+{
+"rcept_dt": "20240422",
+"rcept_no": "20240422800299",
+"correction": true,
+"ratio_pct": 375268600000.0,
+"amount_won": 375268600000.0,
+"start": "2022-12-05",
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20240424",
+"rcept_no": "20240424800489",
+"correction": false,
+"ratio_pct": 4.9,
+"amount_won": 203398596840.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20240517",
+"rcept_no": "20240517800525",
+"correction": true,
+"ratio_pct": 511679376000.0,
+"amount_won": 511679376000.0,
+"start": "2021-10-25",
+"end": "2021-10-25",
+"report": "체결"
+},
+{
+"rcept_dt": "20240520",
+"rcept_no": "20240520800415",
+"correction": false,
+"ratio_pct": 2.6,
+"amount_won": 93962000000.0,
+"start": "2021-10-01",
+"end": null,
+"report": "해지"
+},
+{
+"rcept_dt": "20240523",
+"rcept_no": "20240523800106",
+"correction": true,
+"ratio_pct": 242584000000.0,
+"amount_won": 242584000000.0,
+"start": "2023-07-01",
+"end": "2026-08-01",
+"report": "체결"
+},
+{
+"rcept_dt": "20240523",
+"rcept_no": "20240523800122",
+"correction": true,
+"ratio_pct": 83554630000.0,
+"amount_won": 83554630000.0,
+"start": "2024-02-26",
+"end": "2026-08-25",
+"report": "체결"
+},
+{
+"rcept_dt": "20240528",
+"rcept_no": "20240528800547",
+"correction": true,
+"ratio_pct": 268331000000.0,
+"amount_won": 268331000000.0,
+"start": "2022-01-10",
+"end": "2025-06-20",
+"report": "체결"
+},
+{
+"rcept_dt": "20240625",
+"rcept_no": "20240625800519",
+"correction": true,
+"ratio_pct": 148553000000.0,
+"amount_won": 148553000000.0,
+"start": "2022-01-01",
+"end": "2021-09-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20240710",
+"rcept_no": "20240710800073",
+"correction": true,
+"ratio_pct": 438350000000.0,
+"amount_won": 438350000000.0,
+"start": "2021-06-04",
+"end": "2024-12-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20240716",
+"rcept_no": "20240716800574",
+"correction": true,
+"ratio_pct": 126788200000.0,
+"amount_won": 126788200000.0,
+"start": "2023-02-09",
+"end": "2024-10-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20240719",
+"rcept_no": "20240719800176",
+"correction": true,
+"ratio_pct": 328239811870.0,
+"amount_won": 328239811870.0,
+"start": "2021-12-28",
+"end": "2025-12-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20240821",
+"rcept_no": "20240821800381",
+"correction": false,
+"ratio_pct": 4.3,
+"amount_won": 179385452400.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20240826",
+"rcept_no": "20240826800403",
+"correction": true,
+"ratio_pct": 1127419030691.0,
+"amount_won": 1127419030691.0,
+"start": "2020-04-13",
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20240912",
+"rcept_no": "20240912800330",
+"correction": true,
+"ratio_pct": 138400000000.0,
+"amount_won": 138400000000.0,
+"start": "2022-03-08",
+"end": "2025-09-07",
+"report": "체결"
+},
+{
+"rcept_dt": "20240925",
+"rcept_no": "20240925800350",
+"correction": true,
+"ratio_pct": 484249970162.0,
+"amount_won": 484249970162.0,
+"start": "2022-05-30",
+"end": "2025-10-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20240927",
+"rcept_no": "20240927800121",
+"correction": true,
+"ratio_pct": 237845600000.0,
+"amount_won": 237845600000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20240930",
+"rcept_no": "20240930800651",
+"correction": true,
+"ratio_pct": 5.2,
+"amount_won": 219795000000.0,
+"start": "2023-11-30",
+"end": "2026-05-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20241008",
+"rcept_no": "20241008800402",
+"correction": false,
+"ratio_pct": 3.1,
+"amount_won": 130993500000.0,
+"start": null,
+"end": null,
+"report": "해지"
+},
+{
+"rcept_dt": "20241015",
+"rcept_no": "20241015800193",
+"correction": true,
+"ratio_pct": 97476000000.0,
+"amount_won": 97476000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20241016",
+"rcept_no": "20241016800420",
+"correction": true,
+"ratio_pct": 295025687275.0,
+"amount_won": 295025687275.0,
+"start": "2016-08-18",
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20241025",
+"rcept_no": "20241025800534",
+"correction": false,
+"ratio_pct": 5.2,
+"amount_won": 219795000000.0,
+"start": "2023-11-30",
+"end": "2026-05-31",
+"report": "해지"
+},
+{
+"rcept_dt": "20241025",
+"rcept_no": "20241025800546",
+"correction": true,
+"ratio_pct": 6.4,
+"amount_won": 180016480759.0,
+"start": "2018-10-16",
+"end": "2018-10-16",
+"report": "체결"
+},
+{
+"rcept_dt": "20241030",
+"rcept_no": "20241030800586",
+"correction": false,
+"ratio_pct": 5.8,
+"amount_won": 244500000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20241128",
+"rcept_no": "20241128800341",
+"correction": false,
+"ratio_pct": 24.7,
+"amount_won": 1034992435600.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20241129",
+"rcept_no": "20241129800686",
+"correction": true,
+"ratio_pct": 302093000000.0,
+"amount_won": 302093000000.0,
+"start": "2021-10-13",
+"end": "2025-04-10",
+"report": "체결"
+},
+{
+"rcept_dt": "20241213",
+"rcept_no": "20241213801883",
+"correction": true,
+"ratio_pct": 311533241410.0,
+"amount_won": 311533241410.0,
+"start": "2016-08-18",
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20241224",
+"rcept_no": "20241224800532",
+"correction": true,
+"ratio_pct": 129886362000.0,
+"amount_won": 129886362000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20241227",
+"rcept_no": "20241227800812",
+"correction": false,
+"ratio_pct": 6.5,
+"amount_won": 274151959920.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20241227",
+"rcept_no": "20241227800936",
+"correction": true,
+"ratio_pct": 20.6,
+"amount_won": 575051400000.0,
+"start": "2021-06-04",
+"end": "2024-12-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20241227",
+"rcept_no": "20241227800939",
+"correction": true,
+"ratio_pct": 8.9,
+"amount_won": 248301680000.0,
+"start": "2015-05-28",
+"end": "2024-12-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20250103",
+"rcept_no": "20250103800154",
+"correction": true,
+"ratio_pct": 248301680000.0,
+"amount_won": 248301680000.0,
+"start": "2015-05-28",
+"end": "2025-08-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20250106",
+"rcept_no": "20250106800566",
+"correction": true,
+"ratio_pct": 697301595683.0,
+"amount_won": 697301595683.0,
+"start": "2023-01-27",
+"end": "2027-02-26",
+"report": "체결"
+},
+{
+"rcept_dt": "20250122",
+"rcept_no": "20250122800649",
+"correction": true,
+"ratio_pct": 3.0,
+"amount_won": 97472619047.0,
+"start": "2024-01-24",
+"end": "2028-10-22",
+"report": "체결"
+},
+{
+"rcept_dt": "20250218",
+"rcept_no": "20250218800523",
+"correction": true,
+"ratio_pct": 3.0,
+"amount_won": 158252900370.0,
+"start": "2019-01-01",
+"end": "2025-02-18",
+"report": "체결"
+},
+{
+"rcept_dt": "20250224",
+"rcept_no": "20250224800007",
+"correction": true,
+"ratio_pct": 20.6,
+"amount_won": 575051400000.0,
+"start": "2021-06-04",
+"end": "2025-02-21",
+"report": "체결"
+},
+{
+"rcept_dt": "20250227",
+"rcept_no": "20250227801231",
+"correction": true,
+"ratio_pct": 285361197700.0,
+"amount_won": 285361197700.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20250227",
+"rcept_no": "20250227801238",
+"correction": true,
+"ratio_pct": 254166113200.0,
+"amount_won": 254166113200.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20250227",
+"rcept_no": "20250227801243",
+"correction": true,
+"ratio_pct": 237594815400.0,
+"amount_won": 237594815400.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20250321",
+"rcept_no": "20250321800777",
+"correction": false,
+"ratio_pct": 3.3,
+"amount_won": 138269340000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20250414",
+"rcept_no": "20250414800246",
+"correction": true,
+"ratio_pct": 374969618541.0,
+"amount_won": 374969618541.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20250512",
+"rcept_no": "20250512800218",
+"correction": false,
+"ratio_pct": 3.2,
+"amount_won": 136944000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20250519",
+"rcept_no": "20250519800396",
+"correction": false,
+"ratio_pct": 10.3,
+"amount_won": 436907473200.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20250526",
+"rcept_no": "20250526800347",
+"correction": false,
+"ratio_pct": 12.8,
+"amount_won": 356406000000.0,
+"start": null,
+"end": null,
+"report": "해지"
+},
+{
+"rcept_dt": "20250529",
+"rcept_no": "20250529800390",
+"correction": false,
+"ratio_pct": 9.6,
+"amount_won": 410453935055.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20250530",
+"rcept_no": "20250530800386",
+"correction": true,
+"ratio_pct": 6.4,
+"amount_won": 180016480759.0,
+"start": "2018-10-16",
+"end": "2025-05-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20250610",
+"rcept_no": "20250610800155",
+"correction": true,
+"ratio_pct": 137992909164.0,
+"amount_won": 137992909164.0,
+"start": "2022-09-26",
+"end": "2025-11-15",
+"report": "체결"
+},
+{
+"rcept_dt": "20250617",
+"rcept_no": "20250617800231",
+"correction": true,
+"ratio_pct": 1402370333636.0,
+"amount_won": 1402370333636.0,
+"start": "2020-04-13",
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20250626",
+"rcept_no": "20250626800216",
+"correction": true,
+"ratio_pct": 628671568000.0,
+"amount_won": 628671568000.0,
+"start": "2021-10-25",
+"end": "2026-05-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20250707",
+"rcept_no": "20250707800459",
+"correction": true,
+"ratio_pct": 92471647160.0,
+"amount_won": 92471647160.0,
+"start": "2025-07-07",
+"end": "2028-11-06",
+"report": "체결"
+},
+{
+"rcept_dt": "20250710",
+"rcept_no": "20250710800123",
+"correction": true,
+"ratio_pct": 196306262584.0,
+"amount_won": 240616688000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20250722",
+"rcept_no": "20250722800134",
+"correction": true,
+"ratio_pct": 6.0,
+"amount_won": 211177000000.0,
+"start": "2021-10-27",
+"end": "2025-07-21",
+"report": "체결"
+},
+{
+"rcept_dt": "20250725",
+"rcept_no": "20250725800683",
+"correction": true,
+"ratio_pct": 169553000000.0,
+"amount_won": 169553000000.0,
+"start": "2022-01-01",
+"end": "2025-11-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20250728",
+"rcept_no": "20250728800385",
+"correction": false,
+"ratio_pct": 10.5,
+"amount_won": 445323779600.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20250807",
+"rcept_no": "20250807800069",
+"correction": true,
+"ratio_pct": 266644800000.0,
+"amount_won": 266644800000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20250814",
+"rcept_no": "20250814800293",
+"correction": true,
+"ratio_pct": 314181626000.0,
+"amount_won": 314181626000.0,
+"start": "2016-08-18",
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20250818",
+"rcept_no": "20250818800005",
+"correction": true,
+"ratio_pct": 158252900370.0,
+"amount_won": 158252900370.0,
+"start": "2019-01-01",
+"end": "2027-01-22",
+"report": "체결"
+},
+{
+"rcept_dt": "20250828",
+"rcept_no": "20250828800454",
+"correction": true,
+"ratio_pct": 6.4,
+"amount_won": 180016480759.0,
+"start": "2018-10-16",
+"end": "2025-08-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20250829",
+"rcept_no": "20250829800887",
+"correction": true,
+"ratio_pct": 9.0,
+"amount_won": 250037760000.0,
+"start": "2015-05-28",
+"end": "2025-08-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20250901",
+"rcept_no": "20250901800381",
+"correction": true,
+"ratio_pct": 1034992435600.0,
+"amount_won": 1034992435600.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20250903",
+"rcept_no": "20250903800415",
+"correction": true,
+"ratio_pct": 244500000000.0,
+"amount_won": 244500000000.0,
+"start": "2024-11-20",
+"end": "2030-03-04",
+"report": "체결"
+},
+{
+"rcept_dt": "20250905",
+"rcept_no": "20250905800401",
+"correction": true,
+"ratio_pct": 151349000000.0,
+"amount_won": 151349000000.0,
+"start": "2022-03-08",
+"end": "2025-09-07",
+"report": "체결"
+},
+{
+"rcept_dt": "20250923",
+"rcept_no": "20250923800383",
+"correction": true,
+"ratio_pct": 546368438000.0,
+"amount_won": 546368438000.0,
+"start": "2021-12-28",
+"end": "2025-12-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20250923",
+"rcept_no": "20250923800532",
+"correction": false,
+"ratio_pct": 22.6,
+"amount_won": 960203838000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20250924",
+"rcept_no": "20250924800053",
+"correction": false,
+"ratio_pct": 4.5,
+"amount_won": 189607206228.0,
+"start": "2025-09-23",
+"end": "2028-07-21",
+"report": "체결"
+},
+{
+"rcept_dt": "20250925",
+"rcept_no": "20250925800276",
+"correction": true,
+"ratio_pct": 9.0,
+"amount_won": 250037760000.0,
+"start": "2015-05-28",
+"end": "2025-11-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20251002",
+"rcept_no": "20251002800077",
+"correction": true,
+"ratio_pct": 86254630000.0,
+"amount_won": 86254630000.0,
+"start": "2024-02-26",
+"end": "2026-08-25",
+"report": "체결"
+},
+{
+"rcept_dt": "20251022",
+"rcept_no": "20251022800143",
+"correction": false,
+"ratio_pct": 9.9,
+"amount_won": 419551246300.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20251106",
+"rcept_no": "20251106800720",
+"correction": false,
+"ratio_pct": 9.8,
+"amount_won": 416506000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20251121",
+"rcept_no": "20251121800506",
+"correction": false,
+"ratio_pct": 3.6,
+"amount_won": 151200000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20251126",
+"rcept_no": "20251126800748",
+"correction": false,
+"ratio_pct": 5.0,
+"amount_won": 184722679000.0,
+"start": "2022-10-01",
+"end": "2025-12-31",
+"report": "해지"
+},
+{
+"rcept_dt": "20251126",
+"rcept_no": "20251126800781",
+"correction": false,
+"ratio_pct": 6.0,
+"amount_won": 257254481100.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20251127",
+"rcept_no": "20251127800004",
+"correction": true,
+"ratio_pct": 1.8,
+"amount_won": 98627730000.0,
+"start": "2023-01-05",
+"end": "2025-11-26",
+"report": "체결"
+},
+{
+"rcept_dt": "20251128",
+"rcept_no": "20251128801320",
+"correction": true,
+"ratio_pct": 9.0,
+"amount_won": 250037760000.0,
+"start": "2015-05-28",
+"end": "2025-11-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20251201",
+"rcept_no": "20251201800429",
+"correction": true,
+"ratio_pct": 9.0,
+"amount_won": 250037760000.0,
+"start": "2015-05-28",
+"end": "2026-01-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20251216",
+"rcept_no": "20251216801704",
+"correction": true,
+"ratio_pct": 313311366500.0,
+"amount_won": 313311366500.0,
+"start": "2016-08-18",
+"end": "2026-02-28",
+"report": "체결"
+},
+{
+"rcept_dt": "20251223",
+"rcept_no": "20251223800465",
+"correction": false,
+"ratio_pct": 7.1,
+"amount_won": 302235920000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20251229",
+"rcept_no": "20251229800142",
+"correction": true,
+"ratio_pct": 180016480759.0,
+"amount_won": 180016480759.0,
+"start": "2018-10-16",
+"end": "2025-12-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20251230",
+"rcept_no": "20251230800403",
+"correction": true,
+"ratio_pct": 9.0,
+"amount_won": 250037760000.0,
+"start": "2015-05-28",
+"end": "2026-01-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20260106",
+"rcept_no": "20260106800390",
+"correction": false,
+"ratio_pct": 9.2,
+"amount_won": 391249424480.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20260120",
+"rcept_no": "20260120800763",
+"correction": false,
+"ratio_pct": 5.4,
+"amount_won": 229659922064.0,
+"start": "2026-01-20",
+"end": "2031-12-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20260205",
+"rcept_no": "20260205800384",
+"correction": false,
+"ratio_pct": 21.7,
+"amount_won": 924430915470.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20260206",
+"rcept_no": "20260206802468",
+"correction": true,
+"ratio_pct": 191835000000.0,
+"amount_won": 191835000000.0,
+"start": "2023-10-12",
+"end": "2026-11-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20260220",
+"rcept_no": "20260220800518",
+"correction": true,
+"ratio_pct": 303259126700.0,
+"amount_won": 303259126700.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20260220",
+"rcept_no": "20260220800522",
+"correction": true,
+"ratio_pct": 350085487900.0,
+"amount_won": 350085487900.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20260223",
+"rcept_no": "20260223801132",
+"correction": true,
+"ratio_pct": 5.9,
+"amount_won": 316761431250.0,
+"start": "2016-08-18",
+"end": "2026-02-28",
+"report": "체결"
+},
+{
+"rcept_dt": "20260327",
+"rcept_no": "20260327802638",
+"correction": true,
+"ratio_pct": 316761431250.0,
+"amount_won": 316761431250.0,
+"start": "2016-08-18",
+"end": "2026-03-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20260424",
+"rcept_no": "20260424800673",
+"correction": true,
+"ratio_pct": 3.6,
+"amount_won": 151200000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20260429",
+"rcept_no": "20260429800887",
+"correction": true,
+"ratio_pct": 1416629933636.0,
+"amount_won": 1416629933636.0,
+"start": "2020-04-13",
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20260526",
+"rcept_no": "20260526800829",
+"correction": false,
+"ratio_pct": 3.8,
+"amount_won": 140774500000.0,
+"start": null,
+"end": null,
+"report": "해지"
+},
+{
+"rcept_dt": "20260611",
+"rcept_no": "20260611800770",
+"correction": false,
+"ratio_pct": 7.2,
+"amount_won": 297596000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20260624",
+"rcept_no": "20260624800262",
+"correction": true,
+"ratio_pct": 153969570000.0,
+"amount_won": 153969570000.0,
+"start": "2025-04-21",
+"end": "2028-04-20",
+"report": "체결"
+},
+{
+"rcept_dt": "20260629",
+"rcept_no": "20260629800518",
+"correction": false,
+"ratio_pct": 9.1,
+"amount_won": 377710454600.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20260730",
+"rcept_no": "20260730800989",
+"correction": true,
+"ratio_pct": 6.7,
+"amount_won": 247301900000.0,
+"start": "2023-07-01",
+"end": "2026-08-01",
+"report": "체결"
+},
+{
+"rcept_dt": "20260807",
+"rcept_no": "20260807800812",
+"correction": true,
+"ratio_pct": 273418744336.0,
+"amount_won": 273418744336.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20260807",
+"rcept_no": "20260807800878",
+"correction": false,
+"ratio_pct": 3.4,
+"amount_won": 140271612719.0,
+"start": "2026-09-01",
+"end": "2033-08-29",
+"report": "체결"
+},
+{
+"rcept_dt": "20260810",
+"rcept_no": "20260810800759",
+"correction": false,
+"ratio_pct": 8.5,
+"amount_won": 353296664980.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20260819",
+"rcept_no": "20260819800570",
+"correction": false,
+"ratio_pct": 5.9,
+"amount_won": 245045365000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20260820",
+"rcept_no": "20260820800501",
+"correction": true,
+"ratio_pct": 7.7,
+"amount_won": 283613724800.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20260821",
+"rcept_no": "20260821800012",
+"correction": true,
+"ratio_pct": 7.8,
+"amount_won": 258841300000.0,
+"start": "2023-10-04",
+"end": "2026-08-20",
+"report": "체결"
+},
+{
+"rcept_dt": "20260821",
+"rcept_no": "20260821800557",
+"correction": true,
+"ratio_pct": 338150000000.0,
+"amount_won": 338150000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20260901",
+"rcept_no": "20260901800351",
+"correction": true,
+"ratio_pct": 475325357160.0,
+"amount_won": 475325357160.0,
+"start": "2023-12-06",
+"end": "2026-09-07",
+"report": "체결"
+},
+{
+"rcept_dt": "20260909",
+"rcept_no": "20260909800105",
+"correction": true,
+"ratio_pct": 394627500000.0,
+"amount_won": 394627500000.0,
+"start": "2025-08-08",
+"end": "2029-06-07",
+"report": "체결"
+},
+{
+"rcept_dt": "20260915",
+"rcept_no": "20260915800798",
+"correction": false,
+"ratio_pct": 7.2,
+"amount_won": 298821300000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20260918",
+"rcept_no": "20260918800395",
+"correction": false,
+"ratio_pct": 5.6,
+"amount_won": 231910100000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20260922",
+"rcept_no": "20260922800081",
+"correction": false,
+"ratio_pct": 13.7,
+"amount_won": 569964000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20260928",
+"rcept_no": "20260928800487",
+"correction": false,
+"ratio_pct": 31.3,
+"amount_won": 1299308486747.0,
+"start": "2026-10-01",
+"end": "2030-12-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20260930",
+"rcept_no": "20260930800786",
+"correction": true,
+"ratio_pct": 172901325216.0,
+"amount_won": 172901325216.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20261015",
+"rcept_no": "20261015800378",
+"correction": false,
+"ratio_pct": 4.4,
+"amount_won": 183391000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20261105",
+"rcept_no": "20261105800394",
+"correction": true,
+"ratio_pct": 319336219003.0,
+"amount_won": 319336219003.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20261120",
+"rcept_no": "20261120800414",
+"correction": false,
+"ratio_pct": 8.4,
+"amount_won": 350087000000.0,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20261207",
+"rcept_no": "20261207800804",
+"correction": true,
+"ratio_pct": 95124500000.0,
+"amount_won": 95124500000.0,
+"start": "2010-10-05",
+"end": "2026-12-31",
+"report": "체결"
+}
+],
+"periodic": [
+{
+"rcept_no": "20190401004227",
+"rcept_dt": "20190401",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20190814000224",
+"rcept_dt": "20190814",
+"kind": "annual",
+"correction": true,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20190814001853",
+"rcept_dt": "20190814",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20200330004562",
+"rcept_dt": "20200330",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20200630000654",
+"rcept_dt": "20200630",
+"kind": "annual",
+"correction": true,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20200630000680",
+"rcept_dt": "20200630",
+"kind": "annual",
+"correction": true,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20200811000187",
+"rcept_dt": "20200811",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20210316000975",
+"rcept_dt": "20210316",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20210817001510",
+"rcept_dt": "20210817",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20220321001372",
+"rcept_dt": "20220321",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20220816001559",
+"rcept_dt": "20220816",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20230316001400",
+"rcept_dt": "20230316",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20230713000082",
+"rcept_dt": "20230713",
+"kind": "annual",
+"correction": true,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20230811001627",
+"rcept_dt": "20230811",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20240320002042",
+"rcept_dt": "20240320",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20240401002733",
+"rcept_dt": "20240401",
+"kind": "annual",
+"correction": true,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20240814002899",
+"rcept_dt": "20240814",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20250318000895",
+"rcept_dt": "20250318",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20250812000514",
+"rcept_dt": "20250812",
+"kind": "annual",
+"correction": true,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20250812000523",
+"rcept_dt": "20250812",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20260318001249",
+"rcept_dt": "20260318",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20260814003567",
+"rcept_dt": "20260814",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20260818000088",
+"rcept_dt": "20260818",
+"kind": "half",
+"correction": true,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+}
+],
+"version": 1
+}
