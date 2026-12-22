@@ -20,7 +20,9 @@ jobs:
       - name: Collect
         env:
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
-        run: timeout 280m python3 collector/collect.py --shard ${{ matrix.shard }} --shards 8 || echo "stopped early; run again to continue"
+        run: |
+          if [ -z "$DART_API_KEY" ]; then echo "::error::DART_API_KEY secret is not available to this workflow"; exit 1; fi
+          timeout 280m python3 collector/collect.py --shard ${{ matrix.shard }} --shards 8 || echo "stopped early; run again to continue"
       - name: Save
         run: |
           git config user.name 'github-actions[bot]'
