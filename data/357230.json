@@ -1,0 +1,262 @@
+{
+"contracts": [],
+"periodic": [
+{
+"rcept_no": "20210817000361",
+"rcept_dt": "20210817",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": 5.0,
+"price_change": 0.0,
+"util_candidates": [
+5.0
+]
+},
+{
+"rcept_no": "20220321001534",
+"rcept_dt": "20220321",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": 0.0,
+"util_candidates": []
+},
+{
+"rcept_no": "20220816002345",
+"rcept_dt": "20220816",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": 0.0,
+"util_candidates": []
+},
+{
+"rcept_no": "20220818000258",
+"rcept_dt": "20220818",
+"kind": "half",
+"correction": true,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": 0.0,
+"util_candidates": []
+},
+{
+"rcept_no": "20221012000315",
+"rcept_dt": "20221012",
+"kind": "half",
+"correction": true,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": 0.0,
+"util_candidates": []
+},
+{
+"rcept_no": "20230321001563",
+"rcept_dt": "20230321",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": 0.0,
+"util_candidates": []
+},
+{
+"rcept_no": "20230811002356",
+"rcept_dt": "20230811",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": 0.0,
+"util_candidates": []
+},
+{
+"rcept_no": "20240320002013",
+"rcept_dt": "20240320",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": 0.0,
+"util_candidates": []
+},
+{
+"rcept_no": "20240516001723",
+"rcept_dt": "20240516",
+"kind": "annual",
+"correction": true,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": 0.0,
+"util_candidates": []
+},
+{
+"rcept_no": "20240814004135",
+"rcept_dt": "20240814",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": 82.65,
+"price_change": 0.0,
+"util_candidates": [
+82.65,
+95.66,
+93.73,
+22438242.0,
+5455868.0,
+4083034.0,
+31977144.0,
+15435019.0,
+6668560.0,
+3203677.0,
+24973323.0,
+3677547.0
+]
+},
+{
+"rcept_no": "20250321001949",
+"rcept_dt": "20250321",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": 82.65,
+"price_change": 0.0,
+"util_candidates": [
+82.65,
+95.66,
+99.4,
+19210.0,
+15274.0,
+87.0,
+673.0,
+4.4,
+22438242.0,
+5656880.0,
+3310163.0,
+31405285.0
+]
+},
+{
+"rcept_no": "20250704000110",
+"rcept_dt": "20250704",
+"kind": "annual",
+"correction": true,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": 82.65,
+"price_change": 0.0,
+"util_candidates": [
+82.65,
+95.66,
+99.4,
+19210.0,
+15274.0,
+87.0,
+673.0,
+4.4,
+22438242.0,
+5656880.0,
+3310163.0,
+31405285.0
+]
+},
+{
+"rcept_no": "20250814003272",
+"rcept_dt": "20250814",
+"kind": "annual",
+"correction": true,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": 82.65,
+"price_change": 0.0,
+"util_candidates": [
+82.65,
+95.66,
+99.4,
+19210.0,
+15274.0,
+87.0,
+673.0,
+4.4,
+22438242.0,
+5656880.0,
+3310163.0,
+31405285.0
+]
+},
+{
+"rcept_no": "20250814003758",
+"rcept_dt": "20250814",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": 0.0,
+"util_candidates": []
+},
+{
+"rcept_no": "20260323001535",
+"rcept_dt": "20260323",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": 95.66,
+"price_change": 0.0,
+"util_candidates": [
+95.66,
+99.4,
+85.61,
+19210.0,
+15274.0,
+33978.0,
+25960.0,
+87.0,
+673.0,
+5880.0,
+4126.0,
+4.4
+]
+},
+{
+"rcept_no": "20260814002386",
+"rcept_dt": "20260814",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": 99.4,
+"price_change": 0.0,
+"util_candidates": [
+99.4,
+85.61,
+69.68,
+151680.0,
+4339.0,
+171508.0,
+4906.0,
+113.07,
+19210.0,
+15274.0,
+33978.0,
+25960.0
+]
+}
+],
+"version": 1
+}
