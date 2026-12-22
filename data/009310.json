@@ -1,0 +1,718 @@
+{
+"contracts": [
+{
+"rcept_dt": "20190121",
+"rcept_no": "20190121800125",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2019-01-21",
+"end": "2019-05-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20190513",
+"rcept_no": "20190513800119",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2019-05-13",
+"end": "2019-09-23",
+"report": "체결"
+},
+{
+"rcept_dt": "20190522",
+"rcept_no": "20190522800175",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2019-05-22",
+"end": "2019-08-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20190531",
+"rcept_no": "20190531800139",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": null,
+"end": null,
+"report": "체결"
+},
+{
+"rcept_dt": "20190918",
+"rcept_no": "20190918800103",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2019-09-17",
+"end": "2021-06-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20191113",
+"rcept_no": "20191113800130",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2019-11-13",
+"end": "2020-06-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20191113",
+"rcept_no": "20191113800143",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2019-11-13",
+"end": "2019-12-24",
+"report": "체결"
+},
+{
+"rcept_dt": "20191114",
+"rcept_no": "20191114800058",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2019-11-14",
+"end": "2020-03-11",
+"report": "체결"
+},
+{
+"rcept_dt": "20200102",
+"rcept_no": "20200102800053",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2019-12-31",
+"end": "2020-08-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20200302",
+"rcept_no": "20200302800265",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2020-03-02",
+"end": "2021-08-01",
+"report": "체결"
+},
+{
+"rcept_dt": "20200305",
+"rcept_no": "20200305800364",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2019-11-14",
+"end": "2020-06-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20200325",
+"rcept_no": "20200325800438",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2020-03-25",
+"end": "2020-08-11",
+"report": "체결"
+},
+{
+"rcept_dt": "20200727",
+"rcept_no": "20200727800473",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2020-03-02",
+"end": "2020-09-19",
+"report": "체결"
+},
+{
+"rcept_dt": "20200805",
+"rcept_no": "20200805800181",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2020-03-25",
+"end": "2020-09-25",
+"report": "체결"
+},
+{
+"rcept_dt": "20200807",
+"rcept_no": "20200807800402",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2019-12-31",
+"end": "2020-10-15",
+"report": "체결"
+},
+{
+"rcept_dt": "20200820",
+"rcept_no": "20200820800111",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2020-09-02",
+"end": "2021-04-06",
+"report": "체결"
+},
+{
+"rcept_dt": "20200901",
+"rcept_no": "20200901800182",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2020-09-01",
+"end": "2021-02-02",
+"report": "체결"
+},
+{
+"rcept_dt": "20200904",
+"rcept_no": "20200904800063",
+"correction": false,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2020-09-04",
+"end": "2021-03-20",
+"report": "체결"
+},
+{
+"rcept_dt": "20200918",
+"rcept_no": "20200918800526",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2020-03-25",
+"end": "2020-10-05",
+"report": "체결"
+},
+{
+"rcept_dt": "20201014",
+"rcept_no": "20201014800418",
+"correction": true,
+"ratio_pct": null,
+"amount_won": null,
+"start": "2019-12-31",
+"end": "2020-10-29",
+"report": "체결"
+},
+{
+"rcept_dt": "20210304",
+"rcept_no": "20210304800074",
+"correction": false,
+"ratio_pct": 2.39,
+"amount_won": 2691120000.0,
+"start": "2021-03-03",
+"end": "2021-04-15",
+"report": "체결"
+},
+{
+"rcept_dt": "20210326",
+"rcept_no": "20210326800347",
+"correction": false,
+"ratio_pct": 9.68,
+"amount_won": 11625550000.0,
+"start": "2021-03-26",
+"end": "2021-07-26",
+"report": "체결"
+},
+{
+"rcept_dt": "20210326",
+"rcept_no": "20210326800507",
+"correction": true,
+"ratio_pct": 9.68,
+"amount_won": 11625550000.0,
+"start": "2021-03-26",
+"end": "2021-07-26",
+"report": "체결"
+},
+{
+"rcept_dt": "20210412",
+"rcept_no": "20210412800098",
+"correction": true,
+"ratio_pct": 2.39,
+"amount_won": 2691120000.0,
+"start": "2021-03-03",
+"end": "2021-04-15",
+"report": "체결"
+},
+{
+"rcept_dt": "20210617",
+"rcept_no": "20210617800064",
+"correction": false,
+"ratio_pct": 2.65,
+"amount_won": 4462500000.0,
+"start": "2021-06-16",
+"end": "2021-08-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20210727",
+"rcept_no": "20210727800113",
+"correction": true,
+"ratio_pct": 9.68,
+"amount_won": 11625550000.0,
+"start": "2021-03-26",
+"end": "2021-07-26",
+"report": "체결"
+},
+{
+"rcept_dt": "20211213",
+"rcept_no": "20211213800157",
+"correction": false,
+"ratio_pct": 5.79,
+"amount_won": 9766000000.0,
+"start": "2021-12-10",
+"end": "2022-07-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20211214",
+"rcept_no": "20211214800327",
+"correction": false,
+"ratio_pct": 4.82,
+"amount_won": 8129580000.0,
+"start": "2021-12-13",
+"end": "2022-11-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20211229",
+"rcept_no": "20211229800075",
+"correction": false,
+"ratio_pct": 6.98,
+"amount_won": 11772000000.0,
+"start": "2021-12-28",
+"end": "2022-09-09",
+"report": "체결"
+},
+{
+"rcept_dt": "20220127",
+"rcept_no": "20220127800172",
+"correction": false,
+"ratio_pct": 7.94,
+"amount_won": 13385415000.0,
+"start": "2022-01-26",
+"end": "2022-05-07",
+"report": "체결"
+},
+{
+"rcept_dt": "20220308",
+"rcept_no": "20220308801167",
+"correction": false,
+"ratio_pct": 10.64,
+"amount_won": 17949341821.0,
+"start": "2022-03-02",
+"end": "2022-12-02",
+"report": "체결"
+},
+{
+"rcept_dt": "20220427",
+"rcept_no": "20220427800185",
+"correction": true,
+"ratio_pct": 7.94,
+"amount_won": 13385415000.0,
+"start": "2022-01-26",
+"end": "2022-10-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20220722",
+"rcept_no": "20220722800050",
+"correction": true,
+"ratio_pct": 5.79,
+"amount_won": 9766000000.0,
+"start": "2021-12-10",
+"end": "2022-07-30",
+"report": "체결"
+},
+{
+"rcept_dt": "20220830",
+"rcept_no": "20220830800077",
+"correction": true,
+"ratio_pct": 6.98,
+"amount_won": 11772000000.0,
+"start": "2021-12-28",
+"end": "2022-09-09",
+"report": "체결"
+},
+{
+"rcept_dt": "20260427",
+"rcept_no": "20260427800848",
+"correction": false,
+"ratio_pct": 8.65,
+"amount_won": 5175900000.0,
+"start": "2026-04-27",
+"end": "2026-07-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20260427",
+"rcept_no": "20260427800852",
+"correction": false,
+"ratio_pct": 17.3,
+"amount_won": 10351800000.0,
+"start": "2026-04-27",
+"end": "2026-10-31",
+"report": "체결"
+},
+{
+"rcept_dt": "20261021",
+"rcept_no": "20261021800309",
+"correction": true,
+"ratio_pct": 17.3,
+"amount_won": 10351800000.0,
+"start": "2026-04-27",
+"end": "2027-01-31",
+"report": "체결"
+}
+],
+"periodic": [
+{
+"rcept_no": "20190329002374",
+"rcept_dt": "20190329",
+"kind": "annual",
+"correction": false,
+"has_order_table": true,
+"backlog_mkrw": 6393476.0,
+"util": null,
+"price_change": null,
+"backlog_unit": 1.0,
+"backlog_total_row": [
+72255378.0,
+10445478.0,
+47050226.0,
+6393476.0
+]
+},
+{
+"rcept_no": "20190814002290",
+"rcept_dt": "20190814",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20190816000012",
+"rcept_dt": "20190816",
+"kind": "half",
+"correction": true
+},
+{
+"rcept_no": "20200330001335",
+"rcept_dt": "20200330",
+"kind": "annual",
+"correction": false,
+"has_order_table": true,
+"backlog_mkrw": 4821172.0,
+"util": null,
+"price_change": null,
+"backlog_unit": 1.0,
+"backlog_total_row": [
+4190772.0,
+4190772.0,
+4821172.0,
+4821172.0
+]
+},
+{
+"rcept_no": "20200814002160",
+"rcept_dt": "20200814",
+"kind": "half",
+"correction": false,
+"has_order_table": true,
+"backlog_mkrw": 4190772.0,
+"util": null,
+"price_change": null,
+"backlog_unit": 1.0,
+"backlog_total_row": [
+3884820.0,
+3884820.0,
+4190772.0,
+4190772.0
+],
+"util_candidates": [
+27264303.0,
+27652397.0,
+3419110.0,
+58335810.0,
+26634784.0,
+27652397.0,
+3419110.0,
+57706291.0,
+2197522.0,
+599630.0
+]
+},
+{
+"rcept_no": "20210319000927",
+"rcept_dt": "20210319",
+"kind": "annual",
+"correction": false,
+"has_order_table": true,
+"backlog_mkrw": 4190772.0,
+"util": null,
+"price_change": null,
+"backlog_unit": 1.0,
+"backlog_total_row": [
+4014929.0,
+4014929.0,
+4190772.0,
+4190772.0
+],
+"util_candidates": [
+107960336.0,
+55312869.0,
+8368258.0,
+171641464.0,
+106199198.0,
+55312869.0,
+7160462.0,
+168672529.0,
+8624303.0,
+1062414.0,
+7046068.0,
+49382528.0
+]
+},
+{
+"rcept_no": "20210805000106",
+"rcept_dt": "20210805",
+"kind": "annual",
+"correction": true,
+"has_order_table": true,
+"backlog_mkrw": 4190772.0,
+"util": null,
+"price_change": null,
+"backlog_unit": 1.0,
+"backlog_total_row": [
+4014929.0,
+4014929.0,
+4190772.0,
+4190772.0
+],
+"util_candidates": [
+107960336.0,
+55312869.0,
+8368258.0,
+171641464.0,
+106199198.0,
+55312869.0,
+7160462.0,
+168672529.0,
+8624303.0,
+1062414.0,
+7046068.0,
+49382528.0
+]
+},
+{
+"rcept_no": "20210817000684",
+"rcept_dt": "20210817",
+"kind": "half",
+"correction": false,
+"has_order_table": true,
+"backlog_mkrw": 29479.0,
+"util": null,
+"price_change": null,
+"backlog_unit": 1.0,
+"backlog_total_row": [
+82837.0,
+53358.0,
+29479.0
+],
+"util_candidates": [
+124909145.0,
+6797996.0,
+131707140.0,
+53357827.0,
+2092769.0,
+55450597.0,
+50876745.0,
+2092769.0,
+52969515.0,
+149058731.0,
+6754090.0,
+155812821.0
+]
+},
+{
+"rcept_no": "20220318000816",
+"rcept_dt": "20220318",
+"kind": "annual",
+"correction": false,
+"has_order_table": true,
+"backlog_mkrw": 47235.0,
+"util": null,
+"price_change": null,
+"backlog_unit": 1.0,
+"backlog_total_row": [
+137519.0,
+90284.0,
+47235.0
+],
+"util_candidates": [
+111242964.0,
+8994636.0,
+120237600.0,
+90283822.0,
+9623123.0,
+99906945.0,
+85280842.0,
+9623123.0,
+94903964.0,
+139641486.0,
+6511579.0,
+146153065.0
+]
+},
+{
+"rcept_no": "20220816000979",
+"rcept_dt": "20220816",
+"kind": "half",
+"correction": false,
+"has_order_table": true,
+"backlog_mkrw": 44616.0,
+"util": null,
+"price_change": null,
+"backlog_unit": 1.0,
+"backlog_total_row": [
+103865.0,
+59249.0,
+44616.0
+]
+},
+{
+"rcept_no": "20230320000425",
+"rcept_dt": "20230320",
+"kind": "annual",
+"correction": false,
+"has_order_table": true,
+"backlog_mkrw": 7532.0,
+"util": null,
+"price_change": null,
+"backlog_unit": 1.0,
+"backlog_total_row": [
+114576.0,
+107044.0,
+7532.0
+]
+},
+{
+"rcept_no": "20230814001179",
+"rcept_dt": "20230814",
+"kind": "half",
+"correction": false,
+"has_order_table": true,
+"backlog_mkrw": 10022.0,
+"util": null,
+"price_change": null,
+"backlog_unit": 1.0,
+"backlog_total_row": [
+16484.0,
+6462.0,
+10022.0
+]
+},
+{
+"rcept_no": "20240318000912",
+"rcept_dt": "20240318",
+"kind": "annual",
+"correction": false,
+"has_order_table": true,
+"backlog_mkrw": 7532.0,
+"util": null,
+"price_change": null,
+"backlog_unit": 1.0,
+"backlog_total_row": [
+114576.0,
+107044.0,
+7532.0
+]
+},
+{
+"rcept_no": "20240730000237",
+"rcept_dt": "20240730",
+"kind": "annual",
+"correction": true,
+"has_order_table": true,
+"backlog_mkrw": 7532.0,
+"util": null,
+"price_change": null,
+"backlog_unit": 1.0,
+"backlog_total_row": [
+114576.0,
+107044.0,
+7532.0
+]
+},
+{
+"rcept_no": "20240814003405",
+"rcept_dt": "20240814",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20250318000654",
+"rcept_dt": "20250318",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20250814002525",
+"rcept_dt": "20250814",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20260318001238",
+"rcept_dt": "20260318",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20260814002040",
+"rcept_dt": "20260814",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": 0.3168326793439984
+},
+{
+"rcept_no": "20261008000421",
+"rcept_dt": "20261008",
+"kind": "half",
+"correction": true,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": 0.3168326793439984
+}
+],
+"version": 1
+}
