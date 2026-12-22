@@ -1,6 +1,7 @@
 """OpenDART 최소 클라이언트. 키는 환경 변수 DART_API_KEY(저장소 비밀값)에서만 읽고, 어디에도 쓰지 않는다.
 일시 오류(500/502/503/504)만 최대 3번까지 물러서며 다시 시도하고, 401/403/429와 상태 오류는 바로 멈춘다."""
 import html
+import http.client
 import io
 import json
 import os
@@ -44,7 +45,7 @@ def request(endpoint, **params):
             if code not in (500, 502, 503, 504) or attempt == 2:
                 raise RuntimeError(f"OpenDART HTTP {code}") from None
             time.sleep(5 * 2 ** attempt)
-        except (urllib.error.URLError, TimeoutError):
+        except (OSError, http.client.HTTPException):  # 연결 끊김·시간 초과 포함
             if attempt == 2:
                 raise RuntimeError("OpenDART network error") from None
             time.sleep(5 * 2 ** attempt)
