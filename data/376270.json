@@ -1,0 +1,261 @@
+{
+"contracts": [
+{
+"rcept_dt": "20260224",
+"rcept_no": "20260224901391",
+"correction": false,
+"ratio_pct": 47.68,
+"amount_won": 7183407000.0,
+"start": "2026-02-23",
+"end": "2027-02-22",
+"report": "체결"
+},
+{
+"rcept_dt": "20260514",
+"rcept_no": "20260514900422",
+"correction": false,
+"ratio_pct": 16.06,
+"amount_won": 2084434000.0,
+"start": "2026-05-14",
+"end": "2027-05-13",
+"report": "체결"
+},
+{
+"rcept_dt": "20260624",
+"rcept_no": "20260624900759",
+"correction": false,
+"ratio_pct": 35.71,
+"amount_won": 4634589030.0,
+"start": "2026-06-23",
+"end": "2026-10-09",
+"report": "체결"
+},
+{
+"rcept_dt": "20260904",
+"rcept_no": "20260904900696",
+"correction": true,
+"ratio_pct": 35.71,
+"amount_won": 4634589030.0,
+"start": "2026-06-23",
+"end": "2026-10-09",
+"report": "체결"
+},
+{
+"rcept_dt": "20260909",
+"rcept_no": "20260909900595",
+"correction": true,
+"ratio_pct": 35.48,
+"amount_won": 4605564300.0,
+"start": "2026-06-23",
+"end": "2026-10-09",
+"report": "체결"
+},
+{
+"rcept_dt": "20261130",
+"rcept_no": "20261130900645",
+"correction": true,
+"ratio_pct": 35.63,
+"amount_won": 4624661865.0,
+"start": "2026-06-23",
+"end": "2027-02-12",
+"report": "체결"
+}
+],
+"periodic": [
+{
+"rcept_no": "20220408001805",
+"rcept_dt": "20220408",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20220816002162",
+"rcept_dt": "20220816",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20230328001015",
+"rcept_dt": "20230328",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20230831000454",
+"rcept_dt": "20230831",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20240329002081",
+"rcept_dt": "20240329",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null
+},
+{
+"rcept_no": "20240807000226",
+"rcept_dt": "20240807",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": 75.9,
+"price_change": null,
+"util_candidates": [
+22500.0,
+2153250.0,
+45000.0,
+4045500.0,
+25000.0,
+2175000.0,
+17074.0,
+1633982.0,
+12748.0,
+1188237.0,
+11591.0,
+1008417.0
+]
+},
+{
+"rcept_no": "20250321001055",
+"rcept_dt": "20250321",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null,
+"util_candidates": [
+966663.0,
+5969062.0,
+6935725.0,
+3267483.0,
+208268.0,
+3391469.0,
+3411505.0,
+347734.0,
+2472040.0,
+1.0,
+1.0,
+73568.0
+]
+},
+{
+"rcept_no": "20250826000347",
+"rcept_dt": "20250826",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null,
+"util_candidates": [
+6935726.0,
+6935726.0,
+3391469.0,
+3347592.0,
+2540009.0,
+215425.0,
+2126526.0,
+10596.0,
+1.0,
+64973.0,
+62808.0,
+47722.0
+]
+},
+{
+"rcept_no": "20260318001660",
+"rcept_dt": "20260318",
+"kind": "annual",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null,
+"util_candidates": [
+6935725.0,
+277328.0,
+0.0,
+0.0,
+7213054.0,
+3391469.0,
+2428381.0,
+0.0,
+5695454.0,
+2472040.0,
+1234924.0,
+2551561.0
+]
+},
+{
+"rcept_no": "20260729000467",
+"rcept_dt": "20260729",
+"kind": "annual",
+"correction": true,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null,
+"util_candidates": [
+6935725.0,
+277328.0,
+0.0,
+0.0,
+7213054.0,
+3391469.0,
+2428381.0,
+0.0,
+5695454.0,
+2472040.0,
+1234924.0,
+2551561.0
+]
+},
+{
+"rcept_no": "20260821000574",
+"rcept_dt": "20260821",
+"kind": "half",
+"correction": false,
+"has_order_table": false,
+"backlog_mkrw": null,
+"util": null,
+"price_change": null,
+"util_candidates": [
+7213054.0,
+7213054.0,
+5695454.0,
+-74232.0,
+5621222.0,
+2551561.0,
+785593.0,
+93252.0,
+-530584.0,
+2713318.0,
+132382.0,
+323044.0
+]
+}
+],
+"version": 1
+}
