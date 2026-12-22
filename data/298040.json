@@ -819,6 +819,16 @@
 "start": null,
 "end": null,
 "report": "체결"
+},
+{
+"rcept_dt": "20261222",
+"rcept_no": "20261222800781",
+"correction": true,
+"ratio_pct": 13.75,
+"amount_won": 425449781072.0,
+"start": "2023-02-15",
+"end": "2026-12-30",
+"report": "체결"
 }
 ],
 "periodic": [
