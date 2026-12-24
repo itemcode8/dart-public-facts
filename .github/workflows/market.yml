@@ -10,12 +10,16 @@ jobs:
   multi:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4]
     steps:
       - uses: actions/checkout@v4
       - name: Key accounts, all listed companies
         env:
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
-        run: python3 collector/market.py multi
+        run: python3 collector/market.py multi --shard ${{ matrix.shard }} --shards 5
       - name: Save
         if: always()
         run: |
@@ -28,12 +32,13 @@ jobs:
           exit 1
   full:
     needs: multi
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3]
+        shard: [0, 1, 2, 3, 4, 5]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -41,7 +46,7 @@ jobs:
       - name: 2025 annual statements
         env:
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
-        run: timeout 160m python3 collector/market.py full --shard ${{ matrix.shard }} --shards 4 || echo "stopped early; run again to continue"
+        run: timeout 160m python3 collector/market.py full --shard ${{ matrix.shard }} --shards 6 || echo "stopped early; run again to continue"
       - name: Save
         if: always()
         run: |

@@ -15,8 +15,8 @@ from pathlib import Path
 import dart
 
 ROOT = Path(__file__).resolve().parents[1] / "market"
-REPORTS = [(2022, "11011"), (2023, "11011"), (2024, "11011"), (2025, "11011")] + \
-          [(y, p) for y in (2024, 2025, 2026) for p in ("11013", "11012", "11014")]
+REPORTS = [(2025, "11011"), (2026, "11014"), (2026, "11012"), (2026, "11013"), (2025, "11014"), (2025, "11012"), (2025, "11013"),
+           (2024, "11014"), (2024, "11012"), (2024, "11013"), (2022, "11011"), (2023, "11011"), (2024, "11011")]
 ACC = {"매출액": "rev", "수익(매출액)": "rev", "영업수익": "rev", "영업이익": "op", "당기순이익": "ni", "자본총계": "eq", "부채총계": "li",
        "자산총계": "as", "유동자산": "ca", "유동부채": "cl"}
 COLS = ("thstrm_amount", "thstrm_add_amount", "frmtrm_amount", "frmtrm_add_amount", "bfefrmtrm_amount")
@@ -42,12 +42,14 @@ def listed():
             for e in root.findall("list") if e.findtext("stock_code", "").strip()]
 
 
-def run_multi():
+def run_multi(shard, shards):
     out = ROOT / "multi"
     out.mkdir(parents=True, exist_ok=True)
-    cos = listed()
-    (ROOT / "companies.json").write_text(json.dumps(cos, ensure_ascii=False, indent=0), encoding="utf-8")
-    for y, rp in REPORTS:
+    cf = ROOT / "companies.json"
+    if not cf.exists():
+        cf.write_text(json.dumps(listed(), ensure_ascii=False, indent=0), encoding="utf-8")
+    cos = json.loads(cf.read_text(encoding="utf-8"))
+    for y, rp in REPORTS[shard::shards]:
         f = out / f"{y}_{rp}.json"
         if f.exists():
             continue
@@ -120,4 +122,4 @@ if __name__ == "__main__":
     ap.add_argument("--shard", type=int, default=0)
     ap.add_argument("--shards", type=int, default=1)
     a = ap.parse_args()
-    run_multi() if a.stage == "multi" else run_full(a.shard, a.shards)
+    run_multi(a.shard, a.shards) if a.stage == "multi" else run_full(a.shard, a.shards)
