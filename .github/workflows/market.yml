@@ -1,0 +1,54 @@
+name: Collect market financials
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: market
+  cancel-in-progress: false
+jobs:
+  multi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Key accounts, all listed companies
+        env:
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+        run: python3 collector/market.py multi
+      - name: Save
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add market || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "market: key accounts"
+          for i in 1 2 3 4 5; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i*7)); done
+          exit 1
+  full:
+    needs: multi
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: 2025 annual statements
+        env:
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+        run: timeout 160m python3 collector/market.py full --shard ${{ matrix.shard }} --shards 4 || echo "stopped early; run again to continue"
+      - name: Save
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add market || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "market: annual statements ${{ matrix.shard }}"
+          for i in 1 2 3 4 5; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i*7)); done
+          exit 1
