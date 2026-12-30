@@ -1,0 +1,52 @@
+name: Collect past filings and prices for the holdout list
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: history
+  cancel-in-progress: false
+jobs:
+  filings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore filings from an earlier run
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/raw
+          key: history-v1-${{ matrix.shard }}-${{ github.run_id }}
+          restore-keys: history-v1-${{ matrix.shard }}-
+      - name: Collect
+        env:
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+        run: |
+          if [ -z "$DART_API_KEY" ]; then echo "::error::DART_API_KEY secret is not available to this workflow"; exit 1; fi
+          timeout 280m python3 collector/history.py filings --raw "$RUNNER_TEMP/raw" --shard ${{ matrix.shard }} --shards 4 || echo "stopped early; run again to continue"
+      - name: Keep filings for the next run
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/raw
+          key: history-v1-${{ matrix.shard }}-${{ github.run_id }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: filings-${{ matrix.shard }}
+          path: ${{ runner.temp }}/raw
+          retention-days: 90
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 collector/history.py prices --out "$RUNNER_TEMP/prices"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prices
+          path: ${{ runner.temp }}/prices
+          retention-days: 90

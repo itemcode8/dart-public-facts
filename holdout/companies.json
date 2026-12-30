@@ -1,0 +1,1206 @@
+{
+ "note": "2026-12-30 무작위로 뽑아 고정한 확인용 회사 목록(DART 2021 상장사 기준, 상장폐지 회사 포함). 과거 공시 숫자와 월말 주가를 받는 데만 씀.",
+ "seed": 20261230,
+ "companies": [
+  {
+   "ticker": "000390",
+   "name": "SP삼화",
+   "market": "KOSPI",
+   "corp_code": "00129387"
+  },
+  {
+   "ticker": "000500",
+   "name": "가온전선",
+   "market": "KOSPI",
+   "corp_code": "00104768"
+  },
+  {
+   "ticker": "000640",
+   "name": "동아제약",
+   "market": "KOSPI",
+   "corp_code": "00116824"
+  },
+  {
+   "ticker": "000880",
+   "name": "한화",
+   "market": "KOSPI",
+   "corp_code": "00160588"
+  },
+  {
+   "ticker": "001470",
+   "name": "삼부토건",
+   "market": "KOSPI",
+   "corp_code": "00125974"
+  },
+  {
+   "ticker": "002210",
+   "name": "동성제약",
+   "market": "KOSPI",
+   "corp_code": "00116268"
+  },
+  {
+   "ticker": "002450",
+   "name": "삼익악기",
+   "market": "KOSPI",
+   "corp_code": "00127857"
+  },
+  {
+   "ticker": "002720",
+   "name": "국제약품",
+   "market": "KOSPI",
+   "corp_code": "00104722"
+  },
+  {
+   "ticker": "002840",
+   "name": "미원상사",
+   "market": "KOSPI",
+   "corp_code": "00121932"
+  },
+  {
+   "ticker": "004080",
+   "name": "신흥",
+   "market": "KOSPI",
+   "corp_code": "00173795"
+  },
+  {
+   "ticker": "004090",
+   "name": "한국석유공업",
+   "market": "KOSPI",
+   "corp_code": "00157991"
+  },
+  {
+   "ticker": "004250",
+   "name": "엔피씨",
+   "market": "KOSPI",
+   "corp_code": "00108038"
+  },
+  {
+   "ticker": "004720",
+   "name": "팜젠사이언스",
+   "market": "KOSPI",
+   "corp_code": "00135050"
+  },
+  {
+   "ticker": "004920",
+   "name": "씨아이테크",
+   "market": "KOSPI",
+   "corp_code": "00127158"
+  },
+  {
+   "ticker": "004970",
+   "name": "신라교역",
+   "market": "KOSPI",
+   "corp_code": "00135962"
+  },
+  {
+   "ticker": "005010",
+   "name": "휴스틸",
+   "market": "KOSPI",
+   "corp_code": "00156488"
+  },
+  {
+   "ticker": "005070",
+   "name": "코스모신소재",
+   "market": "KOSPI",
+   "corp_code": "00129989"
+  },
+  {
+   "ticker": "005940",
+   "name": "NH투자증권",
+   "market": "KOSPI",
+   "corp_code": "00120182"
+  },
+  {
+   "ticker": "006260",
+   "name": "LS",
+   "market": "KOSPI",
+   "corp_code": "00105952"
+  },
+  {
+   "ticker": "006340",
+   "name": "대원전선",
+   "market": "KOSPI",
+   "corp_code": "00260392"
+  },
+  {
+   "ticker": "006490",
+   "name": "프리티",
+   "market": "KOSPI",
+   "corp_code": "00122825"
+  },
+  {
+   "ticker": "006660",
+   "name": "삼성공조",
+   "market": "KOSPI",
+   "corp_code": "00126201"
+  },
+  {
+   "ticker": "009200",
+   "name": "무림페이퍼",
+   "market": "KOSPI",
+   "corp_code": "00136086"
+  },
+  {
+   "ticker": "009410",
+   "name": "태영건설",
+   "market": "KOSPI",
+   "corp_code": "00153861"
+  },
+  {
+   "ticker": "009580",
+   "name": "무림P&P",
+   "market": "KOSPI",
+   "corp_code": "00119007"
+  },
+  {
+   "ticker": "009810",
+   "name": "MDS스피어",
+   "market": "KOSPI",
+   "corp_code": "00103130"
+  },
+  {
+   "ticker": "011150",
+   "name": "CJ씨푸드",
+   "market": "KOSPI",
+   "corp_code": "00129013"
+  },
+  {
+   "ticker": "013030",
+   "name": "하이록코리아",
+   "market": "KOSDAQ",
+   "corp_code": "00165060"
+  },
+  {
+   "ticker": "013120",
+   "name": "동원개발",
+   "market": "KOSDAQ",
+   "corp_code": "00117966"
+  },
+  {
+   "ticker": "014130",
+   "name": "한익스프레스",
+   "market": "KOSPI",
+   "corp_code": "00129509"
+  },
+  {
+   "ticker": "014830",
+   "name": "유니드",
+   "market": "KOSPI",
+   "corp_code": "00159786"
+  },
+  {
+   "ticker": "015760",
+   "name": "한국전력공사",
+   "market": "KOSPI",
+   "corp_code": "00159193"
+  },
+  {
+   "ticker": "016250",
+   "name": "SGC E&C",
+   "market": "KOSDAQ",
+   "corp_code": "00141246"
+  },
+  {
+   "ticker": "016790",
+   "name": "현대사료",
+   "market": "KOSDAQ",
+   "corp_code": "00164618"
+  },
+  {
+   "ticker": "017370",
+   "name": "우신시스템",
+   "market": "KOSPI",
+   "corp_code": "00142883"
+  },
+  {
+   "ticker": "017800",
+   "name": "현대엘리베이터",
+   "market": "KOSPI",
+   "corp_code": "00164724"
+  },
+  {
+   "ticker": "017810",
+   "name": "풀무원",
+   "market": "KOSPI",
+   "corp_code": "00155355"
+  },
+  {
+   "ticker": "018250",
+   "name": "애경산업",
+   "market": "KOSPI",
+   "corp_code": "00139454"
+  },
+  {
+   "ticker": "020000",
+   "name": "한섬",
+   "market": "KOSPI",
+   "corp_code": "00188089"
+  },
+  {
+   "ticker": "021050",
+   "name": "서원",
+   "market": "KOSPI",
+   "corp_code": "00131197"
+  },
+  {
+   "ticker": "023350",
+   "name": "한국종합기술",
+   "market": "KOSPI",
+   "corp_code": "00159500"
+  },
+  {
+   "ticker": "023600",
+   "name": "삼보판지",
+   "market": "KOSDAQ",
+   "corp_code": "00125938"
+  },
+  {
+   "ticker": "023900",
+   "name": "풍국주정",
+   "market": "KOSDAQ",
+   "corp_code": "00155452"
+  },
+  {
+   "ticker": "024110",
+   "name": "기업은행",
+   "market": "KOSPI",
+   "corp_code": "00149646"
+  },
+  {
+   "ticker": "025550",
+   "name": "한국선재",
+   "market": "KOSDAQ",
+   "corp_code": "00158015"
+  },
+  {
+   "ticker": "025820",
+   "name": "이구산업",
+   "market": "KOSPI",
+   "corp_code": "00145464"
+  },
+  {
+   "ticker": "025890",
+   "name": "한국주강",
+   "market": "KOSPI",
+   "corp_code": "00159564"
+  },
+  {
+   "ticker": "026890",
+   "name": "스틱인베스트먼트",
+   "market": "KOSPI",
+   "corp_code": "00117498"
+  },
+  {
+   "ticker": "032280",
+   "name": "삼일",
+   "market": "KOSDAQ",
+   "corp_code": "00127909"
+  },
+  {
+   "ticker": "032500",
+   "name": "케이엠더블유",
+   "market": "KOSDAQ",
+   "corp_code": "00226352"
+  },
+  {
+   "ticker": "032540",
+   "name": "TJ미디어",
+   "market": "KOSDAQ",
+   "corp_code": "00201733"
+  },
+  {
+   "ticker": "032620",
+   "name": "GC메디아이",
+   "market": "KOSDAQ",
+   "corp_code": "00220057"
+  },
+  {
+   "ticker": "032960",
+   "name": "동일기연",
+   "market": "KOSDAQ",
+   "corp_code": "00199076"
+  },
+  {
+   "ticker": "034120",
+   "name": "SBS",
+   "market": "KOSPI",
+   "corp_code": "00130772"
+  },
+  {
+   "ticker": "034220",
+   "name": "LG디스플레이",
+   "market": "KOSPI",
+   "corp_code": "00105873"
+  },
+  {
+   "ticker": "034940",
+   "name": "조아제약",
+   "market": "KOSDAQ",
+   "corp_code": "00231831"
+  },
+  {
+   "ticker": "035460",
+   "name": "기산텔레콤",
+   "market": "KOSDAQ",
+   "corp_code": "00258421"
+  },
+  {
+   "ticker": "036810",
+   "name": "에프에스티",
+   "market": "KOSDAQ",
+   "corp_code": "00223434"
+  },
+  {
+   "ticker": "037350",
+   "name": "성도이엔지",
+   "market": "KOSDAQ",
+   "corp_code": "00216498"
+  },
+  {
+   "ticker": "037370",
+   "name": "EG",
+   "market": "KOSDAQ",
+   "corp_code": "00261054"
+  },
+  {
+   "ticker": "038530",
+   "name": "케이바이오랩스",
+   "market": "KOSDAQ",
+   "corp_code": "00255105"
+  },
+  {
+   "ticker": "039290",
+   "name": "인포뱅크",
+   "market": "KOSDAQ",
+   "corp_code": "00243757"
+  },
+  {
+   "ticker": "039340",
+   "name": "한국경제TV",
+   "market": "KOSDAQ",
+   "corp_code": "00263371"
+  },
+  {
+   "ticker": "040350",
+   "name": "크레오에스지",
+   "market": "KOSDAQ",
+   "corp_code": "00346407"
+  },
+  {
+   "ticker": "042040",
+   "name": "케이피엠테크",
+   "market": "KOSDAQ",
+   "corp_code": "00206686"
+  },
+  {
+   "ticker": "042110",
+   "name": "에스씨디",
+   "market": "KOSDAQ",
+   "corp_code": "00171867"
+  },
+  {
+   "ticker": "043910",
+   "name": "자연과환경",
+   "market": "KOSDAQ",
+   "corp_code": "00418379"
+  },
+  {
+   "ticker": "045510",
+   "name": "정원엔시스",
+   "market": "KOSDAQ",
+   "corp_code": "00147772"
+  },
+  {
+   "ticker": "045520",
+   "name": "크린앤사이언스",
+   "market": "KOSDAQ",
+   "corp_code": "00185222"
+  },
+  {
+   "ticker": "045660",
+   "name": "에이텍",
+   "market": "KOSDAQ",
+   "corp_code": "00256502"
+  },
+  {
+   "ticker": "046120",
+   "name": "오르비텍",
+   "market": "KOSDAQ",
+   "corp_code": "00297989"
+  },
+  {
+   "ticker": "046970",
+   "name": "우리로",
+   "market": "KOSDAQ",
+   "corp_code": "00296005"
+  },
+  {
+   "ticker": "047050",
+   "name": "포스코인터내셔널",
+   "market": "KOSPI",
+   "corp_code": "00124504"
+  },
+  {
+   "ticker": "049720",
+   "name": "고려신용정보",
+   "market": "KOSDAQ",
+   "corp_code": "00336297"
+  },
+  {
+   "ticker": "051360",
+   "name": "토비스",
+   "market": "KOSDAQ",
+   "corp_code": "00390365"
+  },
+  {
+   "ticker": "051490",
+   "name": "나라엠앤디",
+   "market": "KOSDAQ",
+   "corp_code": "00297095"
+  },
+  {
+   "ticker": "052300",
+   "name": "오션인더블유",
+   "market": "KOSDAQ",
+   "corp_code": "00349811"
+  },
+  {
+   "ticker": "052400",
+   "name": "코나아이",
+   "market": "KOSDAQ",
+   "corp_code": "00349732"
+  },
+  {
+   "ticker": "052600",
+   "name": "한네트",
+   "market": "KOSDAQ",
+   "corp_code": "00244783"
+  },
+  {
+   "ticker": "052710",
+   "name": "아모텍",
+   "market": "KOSDAQ",
+   "corp_code": "00298447"
+  },
+  {
+   "ticker": "052860",
+   "name": "아이앤씨",
+   "market": "KOSDAQ",
+   "corp_code": "00365758"
+  },
+  {
+   "ticker": "054210",
+   "name": "이랜텍",
+   "market": "KOSDAQ",
+   "corp_code": "00206659"
+  },
+  {
+   "ticker": "055550",
+   "name": "신한지주",
+   "market": "KOSPI",
+   "corp_code": "00382199"
+  },
+  {
+   "ticker": "058820",
+   "name": "CMG제약",
+   "market": "KOSDAQ",
+   "corp_code": "00380429"
+  },
+  {
+   "ticker": "058860",
+   "name": "KTis",
+   "market": "KOSPI",
+   "corp_code": "00372873"
+  },
+  {
+   "ticker": "060260",
+   "name": "뉴보텍",
+   "market": "KOSDAQ",
+   "corp_code": "00351375"
+  },
+  {
+   "ticker": "060480",
+   "name": "국일신동",
+   "market": "KOSDAQ",
+   "corp_code": "00203847"
+  },
+  {
+   "ticker": "064550",
+   "name": "바이오니아",
+   "market": "KOSDAQ",
+   "corp_code": "00326731"
+  },
+  {
+   "ticker": "065420",
+   "name": "에스아이리소스",
+   "market": "KOSDAQ",
+   "corp_code": "00120906"
+  },
+  {
+   "ticker": "065440",
+   "name": "이루온",
+   "market": "KOSDAQ",
+   "corp_code": "00390514"
+  },
+  {
+   "ticker": "065950",
+   "name": "웰크론",
+   "market": "KOSDAQ",
+   "corp_code": "00362159"
+  },
+  {
+   "ticker": "066900",
+   "name": "디에이피",
+   "market": "KOSDAQ",
+   "corp_code": "00303192"
+  },
+  {
+   "ticker": "067570",
+   "name": "엔브이에이치코리아",
+   "market": "KOSDAQ",
+   "corp_code": "00146436"
+  },
+  {
+   "ticker": "068330",
+   "name": "일신바이오",
+   "market": "KOSDAQ",
+   "corp_code": "00385415"
+  },
+  {
+   "ticker": "069080",
+   "name": "웹젠",
+   "market": "KOSDAQ",
+   "corp_code": "00405320"
+  },
+  {
+   "ticker": "069460",
+   "name": "대호에이엘",
+   "market": "KOSPI",
+   "corp_code": "00428729"
+  },
+  {
+   "ticker": "071280",
+   "name": "로체시스템즈",
+   "market": "KOSDAQ",
+   "corp_code": "00363486"
+  },
+  {
+   "ticker": "071850",
+   "name": "캐스텍코리아",
+   "market": "KOSDAQ",
+   "corp_code": "00302582"
+  },
+  {
+   "ticker": "072020",
+   "name": "중앙백신",
+   "market": "KOSDAQ",
+   "corp_code": "00415327"
+  },
+  {
+   "ticker": "078150",
+   "name": "HB테크놀러지",
+   "market": "KOSDAQ",
+   "corp_code": "00255275"
+  },
+  {
+   "ticker": "079190",
+   "name": "케스피온",
+   "market": "KOSDAQ",
+   "corp_code": "00479705"
+  },
+  {
+   "ticker": "082920",
+   "name": "비츠로셀",
+   "market": "KOSDAQ",
+   "corp_code": "00154718"
+  },
+  {
+   "ticker": "083500",
+   "name": "에프엔에스테크",
+   "market": "KOSDAQ",
+   "corp_code": "00476036"
+  },
+  {
+   "ticker": "083550",
+   "name": "케이엠",
+   "market": "KOSDAQ",
+   "corp_code": "00242934"
+  },
+  {
+   "ticker": "084870",
+   "name": "티비에이치글로벌",
+   "market": "KOSPI",
+   "corp_code": "00409672"
+  },
+  {
+   "ticker": "085620",
+   "name": "미래에셋생명",
+   "market": "KOSPI",
+   "corp_code": "00112332"
+  },
+  {
+   "ticker": "086710",
+   "name": "선진뷰티사이언스",
+   "market": "KOSDAQ",
+   "corp_code": "00132202"
+  },
+  {
+   "ticker": "087260",
+   "name": "모바일어플라이언스",
+   "market": "KOSDAQ",
+   "corp_code": "00556615"
+  },
+  {
+   "ticker": "087600",
+   "name": "픽셀플러스",
+   "market": "KOSDAQ",
+   "corp_code": "00495086"
+  },
+  {
+   "ticker": "089010",
+   "name": "켐트로닉스",
+   "market": "KOSDAQ",
+   "corp_code": "00371485"
+  },
+  {
+   "ticker": "089150",
+   "name": "케이씨티",
+   "market": "KOSDAQ",
+   "corp_code": "00441447"
+  },
+  {
+   "ticker": "089860",
+   "name": "롯데렌탈",
+   "market": "KOSPI",
+   "corp_code": "00545716"
+  },
+  {
+   "ticker": "091580",
+   "name": "상신이디피",
+   "market": "KOSDAQ",
+   "corp_code": "00480783"
+  },
+  {
+   "ticker": "093640",
+   "name": "케이알엠",
+   "market": "KOSDAQ",
+   "corp_code": "00536888"
+  },
+  {
+   "ticker": "093920",
+   "name": "서원인텍",
+   "market": "KOSDAQ",
+   "corp_code": "00445799"
+  },
+  {
+   "ticker": "095190",
+   "name": "신화프리텍",
+   "market": "KOSDAQ",
+   "corp_code": "00526951"
+  },
+  {
+   "ticker": "096770",
+   "name": "SK이노베이션",
+   "market": "KOSPI",
+   "corp_code": "00631518"
+  },
+  {
+   "ticker": "097800",
+   "name": "윈팩",
+   "market": "KOSDAQ",
+   "corp_code": "00536286"
+  },
+  {
+   "ticker": "099320",
+   "name": "쎄트렉아이",
+   "market": "KOSDAQ",
+   "corp_code": "00449254"
+  },
+  {
+   "ticker": "100130",
+   "name": "동국S&C",
+   "market": "KOSDAQ",
+   "corp_code": "00415594"
+  },
+  {
+   "ticker": "103140",
+   "name": "풍산",
+   "market": "KOSPI",
+   "corp_code": "00684714"
+  },
+  {
+   "ticker": "105330",
+   "name": "케이엔더블유",
+   "market": "KOSDAQ",
+   "corp_code": "00606664"
+  },
+  {
+   "ticker": "107640",
+   "name": "한중엔시에스",
+   "market": "KOSDAQ",
+   "corp_code": "00474588"
+  },
+  {
+   "ticker": "108860",
+   "name": "셀바스AI",
+   "market": "KOSDAQ",
+   "corp_code": "00666064"
+  },
+  {
+   "ticker": "109860",
+   "name": "동일금속",
+   "market": "KOSDAQ",
+   "corp_code": "00118284"
+  },
+  {
+   "ticker": "111710",
+   "name": "남화산업",
+   "market": "KOSDAQ",
+   "corp_code": "00245694"
+  },
+  {
+   "ticker": "112610",
+   "name": "씨에스윈드",
+   "market": "KOSPI",
+   "corp_code": "00670340"
+  },
+  {
+   "ticker": "115160",
+   "name": "휴맥스",
+   "market": "KOSDAQ",
+   "corp_code": "00787057"
+  },
+  {
+   "ticker": "115570",
+   "name": "스타플렉스",
+   "market": "KOSDAQ",
+   "corp_code": "00405959"
+  },
+  {
+   "ticker": "115610",
+   "name": "이미지스",
+   "market": "KOSDAQ",
+   "corp_code": "00694942"
+  },
+  {
+   "ticker": "122350",
+   "name": "삼기",
+   "market": "KOSDAQ",
+   "corp_code": "00799177"
+  },
+  {
+   "ticker": "126700",
+   "name": "하이비젼시스템",
+   "market": "KOSDAQ",
+   "corp_code": "00825959"
+  },
+  {
+   "ticker": "129260",
+   "name": "인터지스",
+   "market": "KOSPI",
+   "corp_code": "00151368"
+  },
+  {
+   "ticker": "131180",
+   "name": "딜리",
+   "market": "KOSDAQ",
+   "corp_code": "00629212"
+  },
+  {
+   "ticker": "133750",
+   "name": "메가엠디",
+   "market": "KOSDAQ",
+   "corp_code": "00807555"
+  },
+  {
+   "ticker": "136540",
+   "name": "윈스테크넷",
+   "market": "KOSDAQ",
+   "corp_code": "00868705"
+  },
+  {
+   "ticker": "137940",
+   "name": "넥스트아이",
+   "market": "KOSDAQ",
+   "corp_code": "00614593"
+  },
+  {
+   "ticker": "138080",
+   "name": "오이솔루션",
+   "market": "KOSDAQ",
+   "corp_code": "00571483"
+  },
+  {
+   "ticker": "148150",
+   "name": "세경하이테크",
+   "market": "KOSDAQ",
+   "corp_code": "00913689"
+  },
+  {
+   "ticker": "153710",
+   "name": "옵티팜",
+   "market": "KOSDAQ",
+   "corp_code": "00971726"
+  },
+  {
+   "ticker": "156100",
+   "name": "엘앤케이바이오",
+   "market": "KOSDAQ",
+   "corp_code": "00918222"
+  },
+  {
+   "ticker": "158430",
+   "name": "아톤",
+   "market": "KOSDAQ",
+   "corp_code": "00595182"
+  },
+  {
+   "ticker": "168330",
+   "name": "내츄럴엔도텍",
+   "market": "KOSDAQ",
+   "corp_code": "00923792"
+  },
+  {
+   "ticker": "174900",
+   "name": "앱클론",
+   "market": "KOSDAQ",
+   "corp_code": "00991191"
+  },
+  {
+   "ticker": "179290",
+   "name": "엠아이텍",
+   "market": "KOSDAQ",
+   "corp_code": "00531829"
+  },
+  {
+   "ticker": "179900",
+   "name": "유티아이",
+   "market": "KOSDAQ",
+   "corp_code": "00961774"
+  },
+  {
+   "ticker": "191410",
+   "name": "육일씨엔에쓰",
+   "market": "KOSDAQ",
+   "corp_code": "00843900"
+  },
+  {
+   "ticker": "195500",
+   "name": "마니커에프앤지",
+   "market": "KOSDAQ",
+   "corp_code": "00770312"
+  },
+  {
+   "ticker": "197140",
+   "name": "디지캡",
+   "market": "KOSDAQ",
+   "corp_code": "00681373"
+  },
+  {
+   "ticker": "200710",
+   "name": "에이디테크놀로지",
+   "market": "KOSDAQ",
+   "corp_code": "00657002"
+  },
+  {
+   "ticker": "208370",
+   "name": "셀바스헬스케어",
+   "market": "KOSDAQ",
+   "corp_code": "01047451"
+  },
+  {
+   "ticker": "214180",
+   "name": "헥토이노베이션",
+   "market": "KOSDAQ",
+   "corp_code": "01013311"
+  },
+  {
+   "ticker": "214260",
+   "name": "라파스",
+   "market": "KOSDAQ",
+   "corp_code": "01058101"
+  },
+  {
+   "ticker": "215090",
+   "name": "솔디펜스",
+   "market": "KOSDAQ",
+   "corp_code": "01063884"
+  },
+  {
+   "ticker": "217270",
+   "name": "넵튠",
+   "market": "KOSDAQ",
+   "corp_code": "01067808"
+  },
+  {
+   "ticker": "217480",
+   "name": "에스디생명공학",
+   "market": "KOSDAQ",
+   "corp_code": "01099667"
+  },
+  {
+   "ticker": "224110",
+   "name": "에이텍모빌리티",
+   "market": "KOSDAQ",
+   "corp_code": "01099861"
+  },
+  {
+   "ticker": "226330",
+   "name": "신테카바이오",
+   "market": "KOSDAQ",
+   "corp_code": "01344336"
+  },
+  {
+   "ticker": "226400",
+   "name": "오스테오닉",
+   "market": "KOSDAQ",
+   "corp_code": "01082348"
+  },
+  {
+   "ticker": "226590",
+   "name": "엠디바이스",
+   "market": "KOSDAQ",
+   "corp_code": "01022142"
+  },
+  {
+   "ticker": "238200",
+   "name": "비피도",
+   "market": "KOSDAQ",
+   "corp_code": "01109070"
+  },
+  {
+   "ticker": "241590",
+   "name": "화승엔터프라이즈",
+   "market": "KOSPI",
+   "corp_code": "01128613"
+  },
+  {
+   "ticker": "241710",
+   "name": "코스메카코리아",
+   "market": "KOSDAQ",
+   "corp_code": "00763473"
+  },
+  {
+   "ticker": "244920",
+   "name": "에이플러스에셋",
+   "market": "KOSPI",
+   "corp_code": "00684802"
+  },
+  {
+   "ticker": "246250",
+   "name": "에스엘에스바이오",
+   "market": "KOSDAQ",
+   "corp_code": "01112700"
+  },
+  {
+   "ticker": "251970",
+   "name": "펌텍코리아",
+   "market": "KOSDAQ",
+   "corp_code": "00761059"
+  },
+  {
+   "ticker": "253840",
+   "name": "수젠텍",
+   "market": "KOSDAQ",
+   "corp_code": "01063954"
+  },
+  {
+   "ticker": "263050",
+   "name": "유틸렉스",
+   "market": "KOSDAQ",
+   "corp_code": "01110678"
+  },
+  {
+   "ticker": "263800",
+   "name": "데이타솔루션",
+   "market": "KOSDAQ",
+   "corp_code": "00877819"
+  },
+  {
+   "ticker": "264450",
+   "name": "유비쿼스",
+   "market": "KOSDAQ",
+   "corp_code": "01203376"
+  },
+  {
+   "ticker": "264660",
+   "name": "씨앤지하이테크",
+   "market": "KOSDAQ",
+   "corp_code": "00605328"
+  },
+  {
+   "ticker": "278650",
+   "name": "HLB바이오스텝",
+   "market": "KOSDAQ",
+   "corp_code": "01189438"
+  },
+  {
+   "ticker": "288330",
+   "name": "파라택시스코리아",
+   "market": "KOSDAQ",
+   "corp_code": "01227039"
+  },
+  {
+   "ticker": "288980",
+   "name": "모아데이타",
+   "market": "KOSDAQ",
+   "corp_code": "01423837"
+  },
+  {
+   "ticker": "291650",
+   "name": "츌립앤사이언스",
+   "market": "KOSDAQ",
+   "corp_code": "01265251"
+  },
+  {
+   "ticker": "291810",
+   "name": "핀텔",
+   "market": "KOSDAQ",
+   "corp_code": "01524507"
+  },
+  {
+   "ticker": "300080",
+   "name": "플리토",
+   "market": "KOSDAQ",
+   "corp_code": "01237434"
+  },
+  {
+   "ticker": "301300",
+   "name": "바이브컴퍼니",
+   "market": "KOSDAQ",
+   "corp_code": "00403793"
+  },
+  {
+   "ticker": "306200",
+   "name": "세아제강",
+   "market": "KOSPI",
+   "corp_code": "01325979"
+  },
+  {
+   "ticker": "306620",
+   "name": "지아이에스",
+   "market": "KOSDAQ",
+   "corp_code": "01325429"
+  },
+  {
+   "ticker": "307950",
+   "name": "현대오토에버",
+   "market": "KOSPI",
+   "corp_code": "00362441"
+  },
+  {
+   "ticker": "308100",
+   "name": "형지글로벌",
+   "market": "KOSDAQ",
+   "corp_code": "01181807"
+  },
+  {
+   "ticker": "313760",
+   "name": "캐리",
+   "market": "KOSDAQ",
+   "corp_code": "00863038"
+  },
+  {
+   "ticker": "314130",
+   "name": "지놈앤컴퍼니",
+   "market": "KOSDAQ",
+   "corp_code": "01276026"
+  },
+  {
+   "ticker": "318410",
+   "name": "비비씨",
+   "market": "KOSDAQ",
+   "corp_code": "01153105"
+  },
+  {
+   "ticker": "323280",
+   "name": "태성",
+   "market": "KOSDAQ",
+   "corp_code": "01366000"
+  },
+  {
+   "ticker": "340930",
+   "name": "성원에너텍",
+   "market": "KOSDAQ",
+   "corp_code": "01368637"
+  },
+  {
+   "ticker": "352700",
+   "name": "씨앤투스",
+   "market": "KOSDAQ",
+   "corp_code": "00875237"
+  },
+  {
+   "ticker": "353190",
+   "name": "휴럼",
+   "market": "KOSDAQ",
+   "corp_code": "01453670"
+  },
+  {
+   "ticker": "358570",
+   "name": "지아이이노베이션",
+   "market": "KOSDAQ",
+   "corp_code": "01351080"
+  },
+  {
+   "ticker": "361570",
+   "name": "알비더블유",
+   "market": "KOSDAQ",
+   "corp_code": "01303029"
+  },
+  {
+   "ticker": "367000",
+   "name": "플래티어",
+   "market": "KOSDAQ",
+   "corp_code": "01454341"
+  },
+  {
+   "ticker": "376900",
+   "name": "로킷헬스케어",
+   "market": "KOSDAQ",
+   "corp_code": "01335143"
+  },
+  {
+   "ticker": "377030",
+   "name": "비트맥스",
+   "market": "KOSDAQ",
+   "corp_code": "01409095"
+  },
+  {
+   "ticker": "377480",
+   "name": "마음AI",
+   "market": "KOSDAQ",
+   "corp_code": "01297898"
+  },
+  {
+   "ticker": "381970",
+   "name": "KG모빌리티플랫폼",
+   "market": "KOSPI",
+   "corp_code": "01323032"
+  },
+  {
+   "ticker": "383310",
+   "name": "에코프로에이치엔",
+   "market": "KOSDAQ",
+   "corp_code": "01566248"
+  },
+  {
+   "ticker": "396300",
+   "name": "HT로보틱스",
+   "market": "KOSDAQ",
+   "corp_code": "00534701"
+  },
+  {
+   "ticker": "402340",
+   "name": "SK스퀘어",
+   "market": "KOSPI",
+   "corp_code": "01596425"
+  },
+  {
+   "ticker": "950190",
+   "name": "고스트스튜디오",
+   "market": "KOSDAQ",
+   "corp_code": "01416235"
+  }
+ ]
+}
