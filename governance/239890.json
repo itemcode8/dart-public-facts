@@ -1,0 +1,148 @@
+{
+"years": {
+"2018": {
+"pay_n": 4,
+"pay_won": 264099996000000,
+"done": "p"
+},
+"2019": {
+"pay_n": 4,
+"pay_won": 263000000,
+"done": "p"
+},
+"2020": {
+"pay_n": 4,
+"pay_won": 310000000,
+"done": "psa",
+"stake_pct": 48.15,
+"stake_src": "total",
+"holder_listed": null,
+"audit": {
+"당기": [
+"적정"
+],
+"전기": [
+"적정"
+],
+"전전기": [
+"적정"
+]
+}
+},
+"2021": {
+"pay_n": 4,
+"pay_won": 387000000,
+"done": "ps",
+"stake_pct": 38.11,
+"stake_src": "total",
+"holder_listed": null
+},
+"2022": {
+"pay_n": 4,
+"pay_won": 520000000,
+"done": "psa",
+"stake_pct": 37.93,
+"stake_src": "total",
+"holder_listed": null,
+"audit": {
+"당기": [
+"적정"
+],
+"전기": [
+"적정"
+],
+"전전기": [
+"적정"
+]
+}
+},
+"2023": {
+"pay_n": 5,
+"pay_won": 1097000000,
+"done": "ps",
+"stake_pct": 36.38,
+"stake_src": "total",
+"holder_listed": null
+},
+"2024": {
+"pay_n": 5,
+"pay_won": 1356000000,
+"done": "psa",
+"stake_pct": 36.88,
+"stake_src": "total",
+"holder_listed": null,
+"audit": {
+"당기": [
+"적정",
+"없음"
+],
+"전기": [
+"적정",
+"없음"
+],
+"전전기": [
+"적정",
+"없음"
+]
+}
+}
+},
+"capital": [
+{
+"rcept_dt": "20200107",
+"rcept_no": "20200107000064",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20200107",
+"rcept_no": "20200107000241",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20200107",
+"rcept_no": "20200107000371",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20200107",
+"rcept_no": "20200107000382",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20210108",
+"rcept_no": "20210108000496",
+"kind": "유상증자결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20210202",
+"rcept_no": "20210202000498",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20210203",
+"rcept_no": "20210203000190",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20220527",
+"rcept_no": "20220527000441",
+"kind": "전환사채권발행결정",
+"correction": false,
+"withdrawn": false
+}
+]
+}
