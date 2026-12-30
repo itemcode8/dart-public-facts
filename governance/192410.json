@@ -1,0 +1,428 @@
+{
+"years": {
+"2018": {
+"pay_n": 5,
+"pay_won": 274270800,
+"done": "p"
+},
+"2019": {
+"pay_n": 5,
+"pay_won": 841435000,
+"done": "p"
+},
+"2020": {
+"pay_n": 5,
+"pay_won": 581457000,
+"done": "psa",
+"stake_pct": 44.71,
+"stake_src": "total",
+"holder_listed": null,
+"audit": {
+"당기": [
+"적정"
+],
+"전기": [
+"적정"
+],
+"전전기": [
+"적정"
+]
+}
+},
+"2021": {
+"pay_n": 6,
+"pay_won": 711887000,
+"done": "ps",
+"stake_pct": 40.71,
+"stake_src": "total",
+"holder_listed": null
+},
+"2022": {
+"pay_n": 7,
+"pay_won": 593254000,
+"done": "psa",
+"stake_pct": 19.2,
+"stake_src": "total",
+"holder_listed": "090710",
+"audit": {
+"당기": [
+"적정"
+],
+"전기": [
+"적정"
+],
+"전전기": [
+"적정"
+]
+}
+},
+"2023": {
+"pay_n": 6,
+"pay_won": 459074000,
+"done": "ps",
+"stake_pct": 15.4,
+"stake_src": "total",
+"holder_listed": "090710"
+},
+"2024": {
+"pay_n": 5,
+"pay_won": 427388000,
+"done": "psa",
+"stake_pct": 21.55,
+"stake_src": "total",
+"holder_listed": "090710",
+"audit": {
+"당기": [
+"적정",
+"적정"
+],
+"전기": [
+"적정",
+"적정"
+],
+"전전기": [
+"적정",
+"적정"
+]
+}
+}
+},
+"capital": [
+{
+"rcept_dt": "20200825",
+"rcept_no": "20200824000392",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20200825",
+"rcept_no": "20200824000393",
+"kind": "신주인수권부사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20210210",
+"rcept_no": "20210210000001",
+"kind": "전환사채권발행결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20210210",
+"rcept_no": "20210210000002",
+"kind": "전환사채권발행결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20210210",
+"rcept_no": "20210210000003",
+"kind": "전환사채권발행결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20210216",
+"rcept_no": "20210216001387",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20210430",
+"rcept_no": "20210430000775",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20220506",
+"rcept_no": "20220506000525",
+"kind": "유상증자결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20220506",
+"rcept_no": "20220506000527",
+"kind": "전환사채권발행결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20220506",
+"rcept_no": "20220506000528",
+"kind": "전환사채권발행결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20220623",
+"rcept_no": "20220622000573",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20220623",
+"rcept_no": "20220623000070",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20220728",
+"rcept_no": "20220728000272",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20220728",
+"rcept_no": "20220728000273",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20220830",
+"rcept_no": "20220830001344",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20220830",
+"rcept_no": "20220830001345",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20220919",
+"rcept_no": "20220919000065",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20220919",
+"rcept_no": "20220919000066",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20221223",
+"rcept_no": "20221223000479",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20221223",
+"rcept_no": "20221223000485",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20230106",
+"rcept_no": "20230106000500",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20230106",
+"rcept_no": "20230106000512",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20230127",
+"rcept_no": "20230127000689",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20230127",
+"rcept_no": "20230127000690",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20231004",
+"rcept_no": "20231004000401",
+"kind": "유상증자결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20231004",
+"rcept_no": "20231004000442",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20231220",
+"rcept_no": "20231220000377",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20240131",
+"rcept_no": "20240131000453",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20240221",
+"rcept_no": "20240221001773",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20240502",
+"rcept_no": "20240502000424",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20240521",
+"rcept_no": "20240521000262",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20240620",
+"rcept_no": "20240620000154",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20240701",
+"rcept_no": "20240701000565",
+"kind": "유상증자결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20240702",
+"rcept_no": "20240702000001",
+"kind": "전환사채권발행결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20240704",
+"rcept_no": "20240704000464",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20240708",
+"rcept_no": "20240708000353",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20240718",
+"rcept_no": "20240718000415",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20240801",
+"rcept_no": "20240801000280",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20240805",
+"rcept_no": "20240802000402",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20241230",
+"rcept_no": "20241230000466",
+"kind": "유상증자결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20250107",
+"rcept_no": "20250107000498",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20250311",
+"rcept_no": "20250311001237",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20250326",
+"rcept_no": "20250326001029",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20250526",
+"rcept_no": "20250526000410",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20250623",
+"rcept_no": "20250623000320",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20260911",
+"rcept_no": "20260911000570",
+"kind": "유상증자결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20261006",
+"rcept_no": "20261006000340",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20261021",
+"rcept_no": "20261021000422",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+}
+]
+}

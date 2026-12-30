@@ -1,0 +1,91 @@
+{
+"years": {
+"2018": {
+"pay_n": 4,
+"pay_won": 2241897300,
+"done": "p"
+},
+"2019": {
+"pay_n": 4,
+"pay_won": 2515383410,
+"done": "p"
+},
+"2020": {
+"pay_n": 4,
+"pay_won": 2694562030,
+"done": "psa",
+"stake_pct": 65.12,
+"stake_src": "total",
+"holder_listed": "072710",
+"audit": {
+"당기": [
+"적정"
+],
+"전기": [
+"적정"
+],
+"전전기": [
+"적정"
+]
+}
+},
+"2021": {
+"pay_n": 4,
+"pay_won": 2303986130,
+"done": "ps",
+"stake_pct": 65.13,
+"stake_src": "total",
+"holder_listed": "072710"
+},
+"2022": {
+"pay_n": 4,
+"pay_won": 2515564750,
+"done": "psa",
+"stake_pct": 58.47,
+"stake_src": "total",
+"holder_listed": "072710",
+"audit": {
+"당기": [
+"적정"
+],
+"전기": [
+"적정"
+],
+"전전기": [
+"적정"
+]
+}
+},
+"2023": {
+"pay_n": 4,
+"pay_won": 2463872310,
+"done": "ps",
+"stake_pct": 56.45,
+"stake_src": "total",
+"holder_listed": "072710"
+},
+"2024": {
+"pay_n": 4,
+"pay_won": 2348554890,
+"done": "psa",
+"stake_pct": 56.48,
+"stake_src": "total",
+"holder_listed": "072710",
+"audit": {
+"당기": [
+"적정",
+"적정"
+],
+"전기": [
+"적정",
+"적정"
+],
+"전전기": [
+"적정",
+"적정"
+]
+}
+}
+},
+"capital": []
+}

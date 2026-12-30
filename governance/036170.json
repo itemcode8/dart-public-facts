@@ -1,0 +1,148 @@
+{
+"years": {
+"2018": {
+"pay_n": 7,
+"pay_won": 449000000,
+"done": "p"
+},
+"2019": {
+"pay_n": 7,
+"pay_won": 784547000,
+"done": "p"
+},
+"2020": {
+"pay_n": 5,
+"pay_won": 716012000,
+"done": "psa",
+"stake_pct": 20.25,
+"stake_src": "total",
+"holder_listed": null,
+"audit": {
+"제28기연간": [
+"적정"
+],
+"제27기연간": [
+"적정"
+],
+"제26기연간": [
+"적정"
+]
+}
+},
+"2021": {
+"pay_n": 5,
+"pay_won": 736484000,
+"done": "ps",
+"stake_pct": 20.88,
+"stake_src": "total",
+"holder_listed": null
+},
+"2022": {
+"pay_n": 5,
+"pay_won": 448393000,
+"done": "psa",
+"stake_pct": 30.52,
+"stake_src": "total",
+"holder_listed": null,
+"audit": {
+"제30기연간": [
+"적정"
+],
+"제29기연간": [
+"적정"
+],
+"제28기연간": [
+"적정"
+]
+}
+},
+"2023": {
+"pay_n": 5,
+"pay_won": 386627000,
+"done": "ps",
+"stake_pct": 30.52,
+"stake_src": "total",
+"holder_listed": null
+},
+"2024": {
+"pay_n": 5,
+"pay_won": 368800000,
+"done": "psa",
+"stake_pct": 33.23,
+"stake_src": "total",
+"holder_listed": null,
+"audit": {
+"당기": [
+"적정",
+"없음"
+],
+"전기": [
+"적정",
+"없음"
+],
+"전전기": [
+"적정",
+"적정"
+]
+}
+}
+},
+"capital": [
+{
+"rcept_dt": "20200115",
+"rcept_no": "20200115000516",
+"kind": "전환사채권발행결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20200319",
+"rcept_no": "20200319000640",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20200401",
+"rcept_no": "20200401002465",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20200703",
+"rcept_no": "20200703000497",
+"kind": "유상증자결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20200714",
+"rcept_no": "20200714000260",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20210917",
+"rcept_no": "20210917000341",
+"kind": "유상증자결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20211112",
+"rcept_no": "20211112000210",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20211224",
+"rcept_no": "20211224000336",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+}
+]
+}
