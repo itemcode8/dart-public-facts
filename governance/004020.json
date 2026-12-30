@@ -1,0 +1,83 @@
+{
+"years": {
+"2018": {
+"pay_n": 9,
+"pay_won": 10853000000,
+"done": "p"
+},
+"2019": {
+"pay_n": 9,
+"pay_won": 2240000000,
+"done": "p"
+},
+"2020": {
+"pay_n": 9,
+"pay_won": 2629000000,
+"done": "psa",
+"stake_pct": 35.97,
+"stake_src": "total",
+"holder_listed": null,
+"audit": {
+"당기": [
+"적정"
+],
+"전기": [
+"적정"
+],
+"전전기": [
+"적정"
+]
+}
+},
+"2021": {
+"pay_n": 9,
+"pay_won": 3609000000,
+"done": "ps",
+"stake_pct": 35.97,
+"stake_src": "total",
+"holder_listed": "000270"
+},
+"2022": {
+"pay_n": 9,
+"pay_won": 5950000000,
+"done": "psa",
+"stake_pct": 35.97,
+"stake_src": "total",
+"holder_listed": "000270",
+"audit": {
+"-": [
+"없음",
+"없음",
+"없음"
+]
+}
+},
+"2023": {
+"pay_n": 10,
+"pay_won": 6321000000,
+"done": "ps",
+"stake_pct": 35.96,
+"stake_src": "total",
+"holder_listed": "000270"
+},
+"2024": {
+"pay_n": 9,
+"pay_won": 3744000000,
+"done": "psa",
+"stake_pct": 35.96,
+"stake_src": "total",
+"holder_listed": "000270",
+"audit": {
+"-": [
+"없음",
+"없음",
+"없음",
+"없음",
+"없음",
+"없음"
+]
+}
+}
+},
+"capital": []
+}

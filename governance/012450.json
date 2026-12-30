@@ -1,0 +1,169 @@
+{
+"years": {
+"2018": {
+"pay_n": 5,
+"pay_won": 1147000000,
+"done": "p"
+},
+"2019": {
+"pay_n": 5,
+"pay_won": 917000000,
+"done": "p"
+},
+"2020": {
+"pay_n": 5,
+"pay_won": 786000000,
+"done": "psa",
+"stake_pct": 33.98,
+"stake_src": "total",
+"holder_listed": "000880",
+"audit": {
+"제44기": [
+"적정"
+],
+"제43기": [
+"적정"
+],
+"제42기": [
+"적정"
+]
+}
+},
+"2021": {
+"pay_n": 7,
+"pay_won": 1264000000,
+"done": "ps",
+"stake_pct": 33.98,
+"stake_src": "total",
+"holder_listed": "000880"
+},
+"2022": {
+"pay_n": 7,
+"pay_won": 4753000000,
+"done": "psa",
+"stake_pct": 33.97,
+"stake_src": "total",
+"holder_listed": "000880",
+"audit": {
+"당기": [
+"적정"
+],
+"전기": [
+"적정"
+],
+"전전기": [
+"적정"
+]
+}
+},
+"2023": {
+"pay_n": 7,
+"pay_won": 4657000000,
+"done": "ps",
+"stake_pct": 33.98,
+"stake_src": "total",
+"holder_listed": "000880"
+},
+"2024": {
+"pay_n": 7,
+"pay_won": 5150000000,
+"done": "psa",
+"stake_pct": 33.98,
+"stake_src": "total",
+"holder_listed": "000880",
+"audit": {
+"당기": [
+"적정",
+"적정"
+],
+"전기": [
+"적정",
+"적정"
+],
+"전전기": [
+"적정",
+"적정"
+]
+}
+}
+},
+"capital": [
+{
+"rcept_dt": "20250320",
+"rcept_no": "20250320001145",
+"kind": "유상증자결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20250326",
+"rcept_no": "20250326000991",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20250408",
+"rcept_no": "20250408000012",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20250408",
+"rcept_no": "20250408002848",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20250418",
+"rcept_no": "20250418000538",
+"kind": "유상증자결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20250418",
+"rcept_no": "20250418000593",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20250418",
+"rcept_no": "20250418000639",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20250421",
+"rcept_no": "20250421000435",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20250430",
+"rcept_no": "20250430001080",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20250521",
+"rcept_no": "20250521000278",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20250627",
+"rcept_no": "20250627000349",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+}
+]
+}

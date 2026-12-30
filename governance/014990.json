@@ -1,0 +1,106 @@
+{
+"years": {
+"2018": {
+"pay_n": 4,
+"pay_won": 591000000,
+"done": "p"
+},
+"2019": {
+"pay_n": 4,
+"pay_won": 789000000,
+"done": "p"
+},
+"2020": {
+"pay_n": 5,
+"pay_won": 541000000,
+"done": "psa",
+"stake_pct": 57.95,
+"stake_src": "total",
+"holder_listed": null,
+"audit": {
+"당기": [
+"적정"
+],
+"전기": [
+"적정"
+],
+"전전기": [
+"적정"
+]
+}
+},
+"2021": {
+"pay_n": 6,
+"pay_won": 563000000,
+"done": "ps",
+"stake_pct": 64.96,
+"stake_src": "total",
+"holder_listed": null
+},
+"2022": {
+"pay_n": 5,
+"pay_won": 582000000,
+"done": "psa",
+"stake_pct": 64.96,
+"stake_src": "total",
+"holder_listed": null,
+"audit": {
+"당기": [
+"적정"
+],
+"전기": [
+"적정"
+],
+"전전기": [
+"적정"
+]
+}
+},
+"2023": {
+"pay_n": 4,
+"pay_won": 611000000,
+"done": "ps",
+"stake_pct": 67.01,
+"stake_src": "total",
+"holder_listed": null
+},
+"2024": {
+"pay_n": 4,
+"pay_won": 744000000,
+"done": "psa",
+"stake_pct": 67.01,
+"stake_src": "total",
+"holder_listed": null,
+"audit": {
+"당기": [
+"적정",
+"적정"
+],
+"전기": [
+"적정",
+"적정"
+],
+"전전기": [
+"적정",
+"적정"
+]
+}
+}
+},
+"capital": [
+{
+"rcept_dt": "20211110",
+"rcept_no": "20211110000188",
+"kind": "유상증자결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20230612",
+"rcept_no": "20230612000312",
+"kind": "유상증자결정",
+"correction": false,
+"withdrawn": false
+}
+]
+}
