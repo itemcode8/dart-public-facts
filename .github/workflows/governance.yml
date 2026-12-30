@@ -1,0 +1,39 @@
+name: Collect governance numbers
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: companies per shard (0 = all)
+        default: '0'
+permissions:
+  contents: write
+concurrency:
+  group: governance
+  cancel-in-progress: false
+jobs:
+  governance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Company-level numbers only
+        env:
+          DART_API_KEY: ${{ secrets.DART_API_KEY }}
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          if [ -z "$DART_API_KEY" ]; then echo "::error::DART_API_KEY secret is not available to this workflow"; exit 1; fi
+          timeout 100m python3 collector/governance.py --shard ${{ matrix.shard }} --shards 4 --limit "$LIMIT" || echo "stopped early; run again to continue"
+      - name: Save
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add governance || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "governance: shard ${{ matrix.shard }}"
+          for i in 1 2 3 4 5; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0; sleep $((i*7)); done
+          exit 1
