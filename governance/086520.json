@@ -1,0 +1,148 @@
+{
+"years": {
+"2018": {
+"pay_n": 5,
+"pay_won": 1247000000,
+"done": "p"
+},
+"2019": {
+"pay_n": 7,
+"pay_won": 1961000000,
+"done": "p"
+},
+"2020": {
+"pay_n": 7,
+"pay_won": 1929000000,
+"done": "psa",
+"stake_pct": 18.05,
+"stake_src": "total",
+"holder_listed": null,
+"audit": {
+"당기": [
+"적정"
+],
+"전기": [
+"적정"
+],
+"전전기": [
+"적정"
+]
+}
+},
+"2021": {
+"pay_n": 8,
+"pay_won": 2307000000,
+"done": "ps",
+"stake_pct": 27.67,
+"stake_src": "total",
+"holder_listed": null
+},
+"2022": {
+"pay_n": 7,
+"pay_won": 1518000000,
+"done": "psa",
+"stake_pct": 26.77,
+"stake_src": "total",
+"holder_listed": null,
+"audit": {
+"당기": [
+"적정"
+],
+"전기": [
+"적정"
+],
+"전전기": [
+"적정"
+]
+}
+},
+"2023": {
+"pay_n": 6,
+"pay_won": 1137000000,
+"done": "ps",
+"stake_pct": 25.58,
+"stake_src": "total",
+"holder_listed": null
+},
+"2024": {
+"pay_n": 6,
+"pay_won": 1361000000,
+"done": "psa",
+"stake_pct": 25.52,
+"stake_src": "total",
+"holder_listed": null,
+"audit": {
+"당기": [
+"적정",
+"적정"
+],
+"전기": [
+"적정",
+"적정"
+],
+"전전기": [
+"적정",
+"적정"
+]
+}
+}
+},
+"capital": [
+{
+"rcept_dt": "20200610",
+"rcept_no": "20200610000427",
+"kind": "교환사채권발행결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20210723",
+"rcept_no": "20210723000400",
+"kind": "전환사채권발행결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20210728",
+"rcept_no": "20210728000392",
+"kind": "전환사채권발행결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20210906",
+"rcept_no": "20210906000335",
+"kind": "유상증자결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20211008",
+"rcept_no": "20211008000176",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20211104",
+"rcept_no": "20211104000095",
+"kind": "유상증자결정",
+"correction": true,
+"withdrawn": false
+},
+{
+"rcept_dt": "20241021",
+"rcept_no": "20241021000263",
+"kind": "교환사채권발행결정",
+"correction": false,
+"withdrawn": false
+},
+{
+"rcept_dt": "20241226",
+"rcept_no": "20241226000355",
+"kind": "교환사채권발행결정",
+"correction": false,
+"withdrawn": false
+}
+]
+}
